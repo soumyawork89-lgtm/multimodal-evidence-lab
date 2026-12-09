@@ -1,0 +1,2472 @@
+{
+  "concepts": [
+    {
+      "id": "c_black",
+      "meaning": "black",
+      "bnGloss": "কালো",
+      "category": "color",
+      "features": [],
+      "aliases": [
+        "black",
+        "কালো"
+      ],
+      "rgb": "#151515"
+    },
+    {
+      "id": "c_white",
+      "meaning": "white",
+      "bnGloss": "সাদা",
+      "category": "color",
+      "features": [],
+      "aliases": [
+        "white",
+        "সাদা"
+      ],
+      "rgb": "#f5f5f5"
+    },
+    {
+      "id": "c_yellow",
+      "meaning": "yellow",
+      "bnGloss": "হলুদ",
+      "category": "color",
+      "features": [],
+      "aliases": [
+        "yellow",
+        "হলুদ"
+      ],
+      "rgb": "#f5d020"
+    },
+    {
+      "id": "c_green",
+      "meaning": "green",
+      "bnGloss": "সবুজ",
+      "category": "color",
+      "features": [],
+      "aliases": [
+        "green",
+        "সবুজ"
+      ],
+      "rgb": "#25843b"
+    },
+    {
+      "id": "c_brown",
+      "meaning": "brown",
+      "bnGloss": "বাদামি",
+      "category": "color",
+      "features": [],
+      "aliases": [
+        "brown",
+        "বাদামি"
+      ],
+      "rgb": "#865738"
+    },
+    {
+      "id": "c_red",
+      "meaning": "red",
+      "bnGloss": "লাল",
+      "category": "color",
+      "features": [],
+      "aliases": [
+        "red",
+        "লাল"
+      ],
+      "rgb": "#cf262b"
+    },
+    {
+      "id": "c_tree",
+      "meaning": "tree",
+      "bnGloss": "গাছ",
+      "category": "plant",
+      "features": [
+        "plant",
+        "tall",
+        "branches"
+      ],
+      "aliases": [
+        "tree",
+        "গাছ"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_goat",
+      "meaning": "goat",
+      "bnGloss": "ছাগল",
+      "category": "animal",
+      "features": [
+        "four",
+        "graze",
+        "horn",
+        "herbivore",
+        "domestic",
+        "milk"
+      ],
+      "aliases": [
+        "goat",
+        "ছাগল"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_hen",
+      "meaning": "hen",
+      "bnGloss": "মুরগি",
+      "category": "animal",
+      "features": [
+        "eggs",
+        "feather",
+        "wings",
+        "domestic"
+      ],
+      "aliases": [
+        "hen",
+        "মুরগি"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_fish",
+      "meaning": "fish",
+      "bnGloss": "মাছ",
+      "category": "animal",
+      "features": [
+        "swim",
+        "fins",
+        "water",
+        "eggs"
+      ],
+      "aliases": [
+        "fish",
+        "মাছ"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_cat",
+      "meaning": "cat",
+      "bnGloss": "বিড়াল",
+      "category": "animal",
+      "features": [
+        "four",
+        "meow",
+        "domestic",
+        "tail"
+      ],
+      "aliases": [
+        "cat",
+        "বিড়াল"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_dog",
+      "meaning": "dog",
+      "bnGloss": "কুকুর",
+      "category": "animal",
+      "features": [
+        "four",
+        "bark",
+        "domestic",
+        "tail"
+      ],
+      "aliases": [
+        "dog",
+        "কুকুর"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_pond",
+      "meaning": "pond",
+      "bnGloss": "পুকুর",
+      "category": "place",
+      "features": [
+        "water",
+        "still"
+      ],
+      "aliases": [
+        "pond",
+        "পুকুর"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_duck",
+      "meaning": "duck",
+      "bnGloss": "হাঁস",
+      "category": "animal",
+      "features": [
+        "swim",
+        "eggs",
+        "feather",
+        "wings",
+        "domestic",
+        "water"
+      ],
+      "aliases": [
+        "duck",
+        "হাঁস"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_jackal",
+      "meaning": "jackal",
+      "bnGloss": "শিয়াল",
+      "category": "animal",
+      "features": [
+        "four",
+        "wild",
+        "carnivore",
+        "tail"
+      ],
+      "aliases": [
+        "jackal",
+        "শিয়াল"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_house",
+      "meaning": "house",
+      "bnGloss": "বাড়ি",
+      "category": "place",
+      "features": [
+        "structure",
+        "roof"
+      ],
+      "aliases": [
+        "house",
+        "বাড়ি"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_river",
+      "meaning": "river",
+      "bnGloss": "নদী",
+      "category": "place",
+      "features": [
+        "water",
+        "flow"
+      ],
+      "aliases": [
+        "river",
+        "নদী"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_bird",
+      "meaning": "bird",
+      "bnGloss": "পাখি",
+      "category": "animal",
+      "features": [
+        "eggs",
+        "fly",
+        "feather",
+        "wings"
+      ],
+      "aliases": [
+        "bird",
+        "পাখি"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_field",
+      "meaning": "field",
+      "bnGloss": "মাঠ",
+      "category": "place",
+      "features": [
+        "land",
+        "grass"
+      ],
+      "aliases": [
+        "field",
+        "মাঠ"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_langur",
+      "meaning": "langur",
+      "bnGloss": "হনুমান",
+      "category": "animal",
+      "features": [
+        "four",
+        "wild",
+        "climb",
+        "tail"
+      ],
+      "aliases": [
+        "langur",
+        "হনুমান"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_rat",
+      "meaning": "rat",
+      "bnGloss": "ইঁদুর",
+      "category": "animal",
+      "features": [
+        "four",
+        "tail"
+      ],
+      "aliases": [
+        "rat",
+        "ইঁদুর"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_fly",
+      "meaning": "fly",
+      "bnGloss": "মাছি",
+      "category": "animal",
+      "features": [
+        "insect",
+        "fly",
+        "wings",
+        "eggs"
+      ],
+      "aliases": [
+        "fly",
+        "মাছি"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_elephant",
+      "meaning": "elephant",
+      "bnGloss": "হাতি",
+      "category": "animal",
+      "features": [
+        "four",
+        "large",
+        "trunk",
+        "largeears",
+        "tusks",
+        "herbivore",
+        "wild"
+      ],
+      "aliases": [
+        "elephant",
+        "হাতি",
+        "elephants",
+        "হাতির মতো"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_cow",
+      "meaning": "cow",
+      "bnGloss": "গরু",
+      "category": "animal",
+      "features": [
+        "four",
+        "large",
+        "graze",
+        "horn",
+        "milk",
+        "herbivore",
+        "domestic"
+      ],
+      "aliases": [
+        "cow",
+        "গরু",
+        "cattle",
+        "গাভী"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_buffalo",
+      "meaning": "buffalo",
+      "bnGloss": "মহিষ",
+      "category": "animal",
+      "features": [
+        "four",
+        "large",
+        "graze",
+        "horn",
+        "milk",
+        "herbivore",
+        "domestic",
+        "mud"
+      ],
+      "aliases": [
+        "buffalo",
+        "মহিষ",
+        "water buffalo",
+        "মোষ"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_sheep",
+      "meaning": "sheep",
+      "bnGloss": "ভেড়া",
+      "category": "animal",
+      "features": [
+        "four",
+        "graze",
+        "wool",
+        "herbivore",
+        "domestic"
+      ],
+      "aliases": [
+        "sheep",
+        "ভেড়া",
+        "ভেড়া",
+        "sheep"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_horse",
+      "meaning": "horse",
+      "bnGloss": "ঘোড়া",
+      "category": "animal",
+      "features": [
+        "four",
+        "large",
+        "graze",
+        "ride",
+        "herbivore",
+        "domestic"
+      ],
+      "aliases": [
+        "horse",
+        "ঘোড়া",
+        "ঘোড়া"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_pig",
+      "meaning": "pig",
+      "bnGloss": "শূকর",
+      "category": "animal",
+      "features": [
+        "four",
+        "domestic",
+        "mud"
+      ],
+      "aliases": [
+        "pig",
+        "শূকর",
+        "শুয়োর",
+        "শুয়োর"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_rabbit",
+      "meaning": "rabbit",
+      "bnGloss": "খরগোশ",
+      "category": "animal",
+      "features": [
+        "four",
+        "longears",
+        "hop",
+        "herbivore"
+      ],
+      "aliases": [
+        "rabbit",
+        "খরগোশ",
+        "bunny"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_tiger",
+      "meaning": "tiger",
+      "bnGloss": "বাঘ",
+      "category": "animal",
+      "features": [
+        "four",
+        "large",
+        "stripes",
+        "carnivore",
+        "wild"
+      ],
+      "aliases": [
+        "tiger",
+        "বাঘ",
+        "tigers"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_lion",
+      "meaning": "lion",
+      "bnGloss": "সিংহ",
+      "category": "animal",
+      "features": [
+        "four",
+        "large",
+        "mane",
+        "carnivore",
+        "wild"
+      ],
+      "aliases": [
+        "lion",
+        "সিংহ",
+        "lions"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_deer",
+      "meaning": "deer",
+      "bnGloss": "হরিণ",
+      "category": "animal",
+      "features": [
+        "four",
+        "graze",
+        "antlers",
+        "herbivore",
+        "wild"
+      ],
+      "aliases": [
+        "deer",
+        "হরিণ",
+        "deer"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_monkey",
+      "meaning": "monkey",
+      "bnGloss": "বানর",
+      "category": "animal",
+      "features": [
+        "four",
+        "climb",
+        "tail",
+        "wild"
+      ],
+      "aliases": [
+        "monkey",
+        "বানর",
+        "বাঁদর"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_snake",
+      "meaning": "snake",
+      "bnGloss": "সাপ",
+      "category": "animal",
+      "features": [
+        "crawl",
+        "legless",
+        "wild"
+      ],
+      "aliases": [
+        "snake",
+        "সাপ",
+        "snakes"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_crocodile",
+      "meaning": "crocodile",
+      "bnGloss": "কুমির",
+      "category": "animal",
+      "features": [
+        "four",
+        "swim",
+        "eggs",
+        "carnivore",
+        "wild"
+      ],
+      "aliases": [
+        "crocodile",
+        "কুমির",
+        "crocodiles"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_turtle",
+      "meaning": "turtle",
+      "bnGloss": "কচ্ছপ",
+      "category": "animal",
+      "features": [
+        "four",
+        "swim",
+        "eggs",
+        "shell",
+        "crawl"
+      ],
+      "aliases": [
+        "turtle",
+        "কচ্ছপ",
+        "tortoise",
+        "কাছিম"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_frog",
+      "meaning": "frog",
+      "bnGloss": "ব্যাঙ",
+      "category": "animal",
+      "features": [
+        "four",
+        "swim",
+        "eggs",
+        "hop"
+      ],
+      "aliases": [
+        "frog",
+        "ব্যাঙ",
+        "frogs"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_butterfly",
+      "meaning": "butterfly",
+      "bnGloss": "প্রজাপতি",
+      "category": "animal",
+      "features": [
+        "insect",
+        "fly",
+        "wings",
+        "flowers"
+      ],
+      "aliases": [
+        "butterfly",
+        "প্রজাপতি",
+        "butterflies"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_bee",
+      "meaning": "bee",
+      "bnGloss": "মৌমাছি",
+      "category": "animal",
+      "features": [
+        "insect",
+        "fly",
+        "wings",
+        "flowers",
+        "honey",
+        "sting"
+      ],
+      "aliases": [
+        "bee",
+        "মৌমাছি",
+        "honeybee"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_ant",
+      "meaning": "ant",
+      "bnGloss": "পিঁপড়ে",
+      "category": "animal",
+      "features": [
+        "insect",
+        "crawl",
+        "colonies"
+      ],
+      "aliases": [
+        "ant",
+        "পিঁপড়ে",
+        "পিঁপড়ে",
+        "পিপড়া"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_mosquito",
+      "meaning": "mosquito",
+      "bnGloss": "মশা",
+      "category": "animal",
+      "features": [
+        "insect",
+        "fly",
+        "wings",
+        "blood",
+        "bite"
+      ],
+      "aliases": [
+        "mosquito",
+        "মশা",
+        "mosquitoes"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_crow",
+      "meaning": "crow",
+      "bnGloss": "কাক",
+      "category": "animal",
+      "features": [
+        "fly",
+        "eggs",
+        "feather",
+        "wings",
+        "caw"
+      ],
+      "aliases": [
+        "crow",
+        "কাক",
+        "crows"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_parrot",
+      "meaning": "parrot",
+      "bnGloss": "টিয়া",
+      "category": "animal",
+      "features": [
+        "fly",
+        "eggs",
+        "feather",
+        "wings",
+        "talk"
+      ],
+      "aliases": [
+        "parrot",
+        "টিয়া",
+        "টিয়া",
+        "টিয়াপাখি"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_owl",
+      "meaning": "owl",
+      "bnGloss": "পেঁচা",
+      "category": "animal",
+      "features": [
+        "fly",
+        "eggs",
+        "feather",
+        "wings",
+        "nocturnal"
+      ],
+      "aliases": [
+        "owl",
+        "পেঁচা",
+        "পেচা"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_peacock",
+      "meaning": "peacock",
+      "bnGloss": "ময়ূর",
+      "category": "animal",
+      "features": [
+        "eggs",
+        "feather",
+        "wings",
+        "fan"
+      ],
+      "aliases": [
+        "peacock",
+        "ময়ূর",
+        "ময়ূর"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_mango",
+      "meaning": "mango",
+      "bnGloss": "আম",
+      "category": "food",
+      "features": [
+        "fruit",
+        "edible",
+        "sweet",
+        "seed"
+      ],
+      "aliases": [
+        "mango",
+        "আম",
+        "mangoes"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_banana",
+      "meaning": "banana",
+      "bnGloss": "কলা",
+      "category": "food",
+      "features": [
+        "fruit",
+        "edible",
+        "sweet",
+        "peel"
+      ],
+      "aliases": [
+        "banana",
+        "কলা",
+        "bananas"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_coconut",
+      "meaning": "coconut",
+      "bnGloss": "নারকেল",
+      "category": "food",
+      "features": [
+        "fruit",
+        "edible",
+        "shell",
+        "waterinside"
+      ],
+      "aliases": [
+        "coconut",
+        "নারকেল",
+        "নারিকেল"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_rice",
+      "meaning": "rice",
+      "bnGloss": "ভাত",
+      "category": "food",
+      "features": [
+        "edible",
+        "cooked",
+        "grain"
+      ],
+      "aliases": [
+        "rice",
+        "ভাত",
+        "cooked rice",
+        "ভাত"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_roti",
+      "meaning": "roti",
+      "bnGloss": "রুটি",
+      "category": "food",
+      "features": [
+        "edible",
+        "cooked",
+        "flat",
+        "wheat"
+      ],
+      "aliases": [
+        "roti",
+        "রুটি",
+        "chapati"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_potato",
+      "meaning": "potato",
+      "bnGloss": "আলু",
+      "category": "food",
+      "features": [
+        "edible",
+        "vegetable",
+        "underground"
+      ],
+      "aliases": [
+        "potato",
+        "আলু",
+        "potatoes"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_onion",
+      "meaning": "onion",
+      "bnGloss": "পেঁয়াজ",
+      "category": "food",
+      "features": [
+        "edible",
+        "vegetable",
+        "layers",
+        "underground"
+      ],
+      "aliases": [
+        "onion",
+        "পেঁয়াজ",
+        "পেঁয়াজ"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_flower",
+      "meaning": "flower",
+      "bnGloss": "ফুল",
+      "category": "plant",
+      "features": [
+        "plant",
+        "flowers",
+        "petals"
+      ],
+      "aliases": [
+        "flower",
+        "ফুল",
+        "flowers"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_lotus",
+      "meaning": "lotus",
+      "bnGloss": "পদ্ম",
+      "category": "plant",
+      "features": [
+        "plant",
+        "flowers",
+        "petals",
+        "waterplant"
+      ],
+      "aliases": [
+        "lotus",
+        "পদ্ম",
+        "পদ্মফুল"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_bamboo",
+      "meaning": "bamboo",
+      "bnGloss": "বাঁশ",
+      "category": "plant",
+      "features": [
+        "plant",
+        "tall",
+        "hollow"
+      ],
+      "aliases": [
+        "bamboo",
+        "বাঁশ",
+        "বাশ"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_umbrella",
+      "meaning": "umbrella",
+      "bnGloss": "ছাতা",
+      "category": "object",
+      "features": [
+        "rain",
+        "portable",
+        "handle",
+        "cover"
+      ],
+      "aliases": [
+        "umbrella",
+        "ছাতা",
+        "umbrellas"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_book",
+      "meaning": "book",
+      "bnGloss": "বই",
+      "category": "object",
+      "features": [
+        "paper",
+        "pages",
+        "read"
+      ],
+      "aliases": [
+        "book",
+        "বই",
+        "books"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_pen",
+      "meaning": "pen",
+      "bnGloss": "কলম",
+      "category": "object",
+      "features": [
+        "write",
+        "ink",
+        "portable"
+      ],
+      "aliases": [
+        "pen",
+        "কলম",
+        "pens"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_pencil",
+      "meaning": "pencil",
+      "bnGloss": "পেন্সিল",
+      "category": "object",
+      "features": [
+        "write",
+        "graphite",
+        "portable"
+      ],
+      "aliases": [
+        "pencil",
+        "পেন্সিল",
+        "pencils"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_chair",
+      "meaning": "chair",
+      "bnGloss": "চেয়ার",
+      "category": "object",
+      "features": [
+        "sit",
+        "furniture",
+        "backrest"
+      ],
+      "aliases": [
+        "chair",
+        "চেয়ার",
+        "চেয়ার"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_bed",
+      "meaning": "bed",
+      "bnGloss": "বিছানা",
+      "category": "object",
+      "features": [
+        "sleep",
+        "furniture"
+      ],
+      "aliases": [
+        "bed",
+        "বিছানা",
+        "খাট"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_bowl",
+      "meaning": "bowl",
+      "bnGloss": "বাটি",
+      "category": "object",
+      "features": [
+        "container",
+        "round",
+        "foodhold"
+      ],
+      "aliases": [
+        "bowl",
+        "বাটি",
+        "bowls"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_cup",
+      "meaning": "cup",
+      "bnGloss": "কাপ",
+      "category": "object",
+      "features": [
+        "container",
+        "drink",
+        "handle"
+      ],
+      "aliases": [
+        "cup",
+        "কাপ",
+        "cups"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_plate",
+      "meaning": "plate",
+      "bnGloss": "থালা",
+      "category": "object",
+      "features": [
+        "flat",
+        "round",
+        "foodhold"
+      ],
+      "aliases": [
+        "plate",
+        "থালা",
+        "প্লেট"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_lamp",
+      "meaning": "lamp",
+      "bnGloss": "বাতি",
+      "category": "object",
+      "features": [
+        "light"
+      ],
+      "aliases": [
+        "lamp",
+        "বাতি",
+        "প্রদীপ"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_knife",
+      "meaning": "knife",
+      "bnGloss": "ছুরি",
+      "category": "object",
+      "features": [
+        "cut",
+        "blade",
+        "handle"
+      ],
+      "aliases": [
+        "knife",
+        "ছুরি",
+        "knives"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_boat",
+      "meaning": "boat",
+      "bnGloss": "নৌকা",
+      "category": "object",
+      "features": [
+        "water",
+        "transport",
+        "float"
+      ],
+      "aliases": [
+        "boat",
+        "নৌকা",
+        "নৌকো"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_bicycle",
+      "meaning": "bicycle",
+      "bnGloss": "সাইকেল",
+      "category": "object",
+      "features": [
+        "transport",
+        "wheels",
+        "pedal"
+      ],
+      "aliases": [
+        "bicycle",
+        "সাইকেল",
+        "bike"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_bus",
+      "meaning": "bus",
+      "bnGloss": "বাস",
+      "category": "object",
+      "features": [
+        "transport",
+        "wheels",
+        "manypassengers"
+      ],
+      "aliases": [
+        "bus",
+        "বাস",
+        "buses"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_school",
+      "meaning": "school",
+      "bnGloss": "বিদ্যালয়",
+      "category": "place",
+      "features": [
+        "structure",
+        "learn",
+        "children"
+      ],
+      "aliases": [
+        "school",
+        "বিদ্যালয়",
+        "স্কুল",
+        "বিদ্যালয়"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_market",
+      "meaning": "market",
+      "bnGloss": "বাজার",
+      "category": "place",
+      "features": [
+        "buy",
+        "sell",
+        "people"
+      ],
+      "aliases": [
+        "market",
+        "বাজার",
+        "markets"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_mountain",
+      "meaning": "mountain",
+      "bnGloss": "পাহাড়",
+      "category": "place",
+      "features": [
+        "large",
+        "tall",
+        "rock"
+      ],
+      "aliases": [
+        "mountain",
+        "পাহাড়",
+        "পাহাড়"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_rain",
+      "meaning": "rain",
+      "bnGloss": "বৃষ্টি",
+      "category": "nature",
+      "features": [
+        "water",
+        "sky",
+        "fall",
+        "wet"
+      ],
+      "aliases": [
+        "rain",
+        "বৃষ্টি",
+        "rainfall"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_sun",
+      "meaning": "sun",
+      "bnGloss": "সূর্য",
+      "category": "nature",
+      "features": [
+        "sky",
+        "light",
+        "hot",
+        "day"
+      ],
+      "aliases": [
+        "sun",
+        "সূর্য",
+        "সূর্য্য"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_moon",
+      "meaning": "moon",
+      "bnGloss": "চাঁদ",
+      "category": "nature",
+      "features": [
+        "sky",
+        "light",
+        "night"
+      ],
+      "aliases": [
+        "moon",
+        "চাঁদ",
+        "চাদ"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_star",
+      "meaning": "star",
+      "bnGloss": "তারা",
+      "category": "nature",
+      "features": [
+        "sky",
+        "light",
+        "night",
+        "small"
+      ],
+      "aliases": [
+        "star",
+        "তারা",
+        "নক্ষত্র"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_fire",
+      "meaning": "fire",
+      "bnGloss": "আগুন",
+      "category": "nature",
+      "features": [
+        "light",
+        "hot",
+        "burn"
+      ],
+      "aliases": [
+        "fire",
+        "আগুন",
+        "flame"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_running",
+      "meaning": "running",
+      "bnGloss": "দৌড়ানো",
+      "category": "action",
+      "features": [
+        "move",
+        "fast",
+        "legs"
+      ],
+      "aliases": [
+        "running",
+        "দৌড়ানো",
+        "দৌড়ানো",
+        "run"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_walking",
+      "meaning": "walking",
+      "bnGloss": "হাঁটা",
+      "category": "action",
+      "features": [
+        "move",
+        "legs"
+      ],
+      "aliases": [
+        "walking",
+        "হাঁটা",
+        "walk"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_sleeping",
+      "meaning": "sleeping",
+      "bnGloss": "ঘুমানো",
+      "category": "action",
+      "features": [
+        "sleep",
+        "rest"
+      ],
+      "aliases": [
+        "sleeping",
+        "ঘুমানো",
+        "sleep"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_writing",
+      "meaning": "writing",
+      "bnGloss": "লেখা",
+      "category": "action",
+      "features": [
+        "write"
+      ],
+      "aliases": [
+        "writing",
+        "লেখা",
+        "writing"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_reading",
+      "meaning": "reading",
+      "bnGloss": "পড়া",
+      "category": "action",
+      "features": [
+        "read"
+      ],
+      "aliases": [
+        "reading",
+        "পড়া",
+        "পড়া"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_carrying",
+      "meaning": "carrying",
+      "bnGloss": "বহন করা",
+      "category": "action",
+      "features": [
+        "move",
+        "hold"
+      ],
+      "aliases": [
+        "carrying",
+        "বহন করা",
+        "carry"
+      ],
+      "rgb": null
+    },
+    {
+      "id": "c_washing",
+      "meaning": "washing",
+      "bnGloss": "ধোয়া",
+      "category": "action",
+      "features": [
+        "water",
+        "clean"
+      ],
+      "aliases": [
+        "washing",
+        "ধোয়া",
+        "ধোয়া",
+        "wash"
+      ],
+      "rgb": null
+    }
+  ],
+  "features": [
+    {
+      "id": "large",
+      "q": "এটি কি আকারে বড়?",
+      "pos": [
+        "large",
+        "big",
+        "বড়",
+        "বড়",
+        "বিশাল"
+      ],
+      "neg": []
+    },
+    {
+      "id": "trunk",
+      "q": "এর কি লম্বা শুঁড় আছে?",
+      "pos": [
+        "trunk",
+        "long trunk",
+        "শুঁড়",
+        "শুঁড়",
+        "শুড়",
+        "শুড়"
+      ],
+      "neg": []
+    },
+    {
+      "id": "largeears",
+      "q": "এর কি বড় কান আছে?",
+      "pos": [
+        "large ears",
+        "big ears",
+        "বড় কান",
+        "বড় কান",
+        "বড় বড় কান",
+        "বড় বড় কান",
+        "লম্বা কান"
+      ],
+      "neg": []
+    },
+    {
+      "id": "longears",
+      "q": "এর কি লম্বা কান আছে?",
+      "pos": [
+        "long ears",
+        "লম্বা কান"
+      ],
+      "neg": []
+    },
+    {
+      "id": "tusks",
+      "q": "এর কি লম্বা হাতির দাঁতের মতো দাঁত আছে?",
+      "pos": [
+        "tusks",
+        "tusk",
+        "হাতির দাঁত",
+        "লম্বা দাঁত"
+      ],
+      "neg": []
+    },
+    {
+      "id": "herbivore",
+      "q": "এটি কি উদ্ভিদ খায়?",
+      "pos": [
+        "herbivore",
+        "plant eater",
+        "পাতা খায়",
+        "পাতা খায়",
+        "উদ্ভিদ খায়"
+      ],
+      "neg": []
+    },
+    {
+      "id": "milk",
+      "q": "এটি কি দুধ দেয়?",
+      "pos": [
+        "gives milk",
+        "milk",
+        "দুধ দেয়",
+        "দুধ দেয়",
+        "দুধ"
+      ],
+      "neg": []
+    },
+    {
+      "id": "mud",
+      "q": "এটি কি কাদায় গড়াগড়ি দেয়?",
+      "pos": [
+        "mud",
+        "কাদা"
+      ],
+      "neg": []
+    },
+    {
+      "id": "wool",
+      "q": "এর কি উল আছে?",
+      "pos": [
+        "wool",
+        "উল",
+        "পশম"
+      ],
+      "neg": []
+    },
+    {
+      "id": "ride",
+      "q": "এর পিঠে কি চড়া যায়?",
+      "pos": [
+        "ride",
+        "rides",
+        "পিঠে চড়া",
+        "পিঠে চড়া"
+      ],
+      "neg": []
+    },
+    {
+      "id": "hop",
+      "q": "এটি কি লাফিয়ে চলে?",
+      "pos": [
+        "hops",
+        "hopping",
+        "লাফায়",
+        "লাফায়",
+        "লাফিয়ে চলে"
+      ],
+      "neg": []
+    },
+    {
+      "id": "stripes",
+      "q": "এর কি ডোরাকাটা দাগ আছে?",
+      "pos": [
+        "stripes",
+        "striped",
+        "ডোরাকাটা",
+        "ডোরা"
+      ],
+      "neg": []
+    },
+    {
+      "id": "mane",
+      "q": "এর কি কেশর আছে?",
+      "pos": [
+        "mane",
+        "কেশর"
+      ],
+      "neg": []
+    },
+    {
+      "id": "carnivore",
+      "q": "এটি কি মাংস খায়?",
+      "pos": [
+        "carnivore",
+        "eats meat",
+        "মাংস খায়",
+        "মাংস খায়"
+      ],
+      "neg": []
+    },
+    {
+      "id": "antlers",
+      "q": "এর কি শাখাযুক্ত শিং আছে?",
+      "pos": [
+        "antlers",
+        "শাখাযুক্ত শিং"
+      ],
+      "neg": []
+    },
+    {
+      "id": "climb",
+      "q": "এটি কি গাছে ওঠে?",
+      "pos": [
+        "climbs trees",
+        "climb",
+        "গাছে ওঠে",
+        "গাছে চড়ে",
+        "গাছে চড়ে"
+      ],
+      "neg": []
+    },
+    {
+      "id": "tail",
+      "q": "এর কি লেজ আছে?",
+      "pos": [
+        "tail",
+        "লেজ"
+      ],
+      "neg": []
+    },
+    {
+      "id": "crawl",
+      "q": "এটি কি হামাগুড়ি দিয়ে চলে?",
+      "pos": [
+        "crawl",
+        "crawls",
+        "হামাগুড়ি",
+        "বুকে ভর দিয়ে চলে"
+      ],
+      "neg": []
+    },
+    {
+      "id": "legless",
+      "q": "এটির কি পা নেই?",
+      "pos": [
+        "no legs",
+        "legless",
+        "পা নেই"
+      ],
+      "neg": []
+    },
+    {
+      "id": "shell",
+      "q": "এর কি শক্ত খোলস আছে?",
+      "pos": [
+        "shell",
+        "hard shell",
+        "খোলস",
+        "শক্ত খোলস"
+      ],
+      "neg": []
+    },
+    {
+      "id": "wings",
+      "q": "এর কি ডানা আছে?",
+      "pos": [
+        "wing",
+        "wings",
+        "ডানা"
+      ],
+      "neg": []
+    },
+    {
+      "id": "flowers",
+      "q": "এটি কি ফুলের সঙ্গে সম্পর্কিত?",
+      "pos": [
+        "flowers",
+        "flower",
+        "ফুল"
+      ],
+      "neg": []
+    },
+    {
+      "id": "honey",
+      "q": "এটি কি মধু তৈরি করে?",
+      "pos": [
+        "honey",
+        "মধু"
+      ],
+      "neg": []
+    },
+    {
+      "id": "sting",
+      "q": "এটি কি হুল ফোটায়?",
+      "pos": [
+        "sting",
+        "হুল",
+        "হুল ফোটায়"
+      ],
+      "neg": []
+    },
+    {
+      "id": "colonies",
+      "q": "এটি কি দলবদ্ধ উপনিবেশে থাকে?",
+      "pos": [
+        "colony",
+        "colonies",
+        "সারিবদ্ধ",
+        "দলবদ্ধ"
+      ],
+      "neg": []
+    },
+    {
+      "id": "blood",
+      "q": "এটি কি রক্ত খায়?",
+      "pos": [
+        "blood",
+        "রক্ত খায়",
+        "রক্ত খায়",
+        "রক্ত চুষে"
+      ],
+      "neg": []
+    },
+    {
+      "id": "bite",
+      "q": "এটি কি কামড়ায়?",
+      "pos": [
+        "bite",
+        "bites",
+        "কামড়ায়",
+        "কামড়ায়"
+      ],
+      "neg": []
+    },
+    {
+      "id": "caw",
+      "q": "এটি কি কা কা ডাকে?",
+      "pos": [
+        "caw",
+        "কা কা"
+      ],
+      "neg": []
+    },
+    {
+      "id": "talk",
+      "q": "এটি কি মানুষের কথা নকল করে?",
+      "pos": [
+        "mimics speech",
+        "talks",
+        "কথা নকল",
+        "কথা বলে"
+      ],
+      "neg": []
+    },
+    {
+      "id": "nocturnal",
+      "q": "এটি কি রাতে সক্রিয় থাকে?",
+      "pos": [
+        "nocturnal",
+        "active at night",
+        "রাতে জাগে",
+        "রাতে সক্রিয়"
+      ],
+      "neg": []
+    },
+    {
+      "id": "fan",
+      "q": "এর কি পেখম আছে?",
+      "pos": [
+        "fan tail",
+        "পেখম"
+      ],
+      "neg": []
+    },
+    {
+      "id": "fruit",
+      "q": "এটি কি ফল?",
+      "pos": [
+        "fruit",
+        "ফল"
+      ],
+      "neg": []
+    },
+    {
+      "id": "edible",
+      "q": "এটি কি খাওয়া যায়?",
+      "pos": [
+        "edible",
+        "food",
+        "খাওয়া যায়",
+        "খাওয়া যায়",
+        "খাবার"
+      ],
+      "neg": []
+    },
+    {
+      "id": "sweet",
+      "q": "এটি কি মিষ্টি?",
+      "pos": [
+        "sweet",
+        "মিষ্টি"
+      ],
+      "neg": []
+    },
+    {
+      "id": "seed",
+      "q": "এর কি বীজ বা আঁটি আছে?",
+      "pos": [
+        "seed",
+        "আঁটি",
+        "বীজ"
+      ],
+      "neg": []
+    },
+    {
+      "id": "peel",
+      "q": "এর কি খোসা ছাড়ানো হয়?",
+      "pos": [
+        "peel",
+        "খোসা ছাড়ানো",
+        "খোসা ছাড়ানো"
+      ],
+      "neg": []
+    },
+    {
+      "id": "waterinside",
+      "q": "এর ভিতরে কি জল আছে?",
+      "pos": [
+        "water inside",
+        "ভেতরে জল",
+        "ভিতরে জল",
+        "ভিতরে পানি"
+      ],
+      "neg": []
+    },
+    {
+      "id": "cooked",
+      "q": "এটি কি রান্না করা খাবার?",
+      "pos": [
+        "cooked",
+        "রান্না",
+        "সেদ্ধ"
+      ],
+      "neg": []
+    },
+    {
+      "id": "grain",
+      "q": "এটি কি শস্যজাত?",
+      "pos": [
+        "grain",
+        "শস্য",
+        "চাল"
+      ],
+      "neg": []
+    },
+    {
+      "id": "flat",
+      "q": "এটি কি চ্যাপ্টা?",
+      "pos": [
+        "flat",
+        "চ্যাপ্টা",
+        "সমতল"
+      ],
+      "neg": []
+    },
+    {
+      "id": "wheat",
+      "q": "এটি কি গম দিয়ে তৈরি?",
+      "pos": [
+        "wheat",
+        "গম",
+        "আটা"
+      ],
+      "neg": []
+    },
+    {
+      "id": "vegetable",
+      "q": "এটি কি সবজি?",
+      "pos": [
+        "vegetable",
+        "সবজি",
+        "তরকারি"
+      ],
+      "neg": []
+    },
+    {
+      "id": "underground",
+      "q": "এটি কি মাটির নিচে জন্মায়?",
+      "pos": [
+        "underground",
+        "মাটির নিচে"
+      ],
+      "neg": []
+    },
+    {
+      "id": "layers",
+      "q": "এর কি স্তর আছে?",
+      "pos": [
+        "layers",
+        "স্তর",
+        "পরত"
+      ],
+      "neg": []
+    },
+    {
+      "id": "petals",
+      "q": "এর কি পাপড়ি আছে?",
+      "pos": [
+        "petals",
+        "পাপড়ি",
+        "পাপড়ি"
+      ],
+      "neg": []
+    },
+    {
+      "id": "waterplant",
+      "q": "এটি কি জলে জন্মায়?",
+      "pos": [
+        "grows in water",
+        "জলে জন্মায়",
+        "জলে জন্মায়"
+      ],
+      "neg": []
+    },
+    {
+      "id": "tall",
+      "q": "এটি কি অনেক উঁচু?",
+      "pos": [
+        "tall",
+        "উঁচু",
+        "উচ্চ",
+        "লম্বা গাছ"
+      ],
+      "neg": []
+    },
+    {
+      "id": "hollow",
+      "q": "এটি কি ভিতরে ফাঁপা?",
+      "pos": [
+        "hollow",
+        "ফাঁপা"
+      ],
+      "neg": []
+    },
+    {
+      "id": "rain",
+      "q": "এটি কি বৃষ্টি থেকে বাঁচায়?",
+      "pos": [
+        "protects from rain",
+        "বৃষ্টি থেকে বাঁচায়",
+        "বৃষ্টি থেকে বাঁচায়",
+        "বৃষ্টিতে ব্যবহার"
+      ],
+      "neg": []
+    },
+    {
+      "id": "portable",
+      "q": "এটি কি হাতে বহন করা যায়?",
+      "pos": [
+        "portable",
+        "হাতে বহন"
+      ],
+      "neg": []
+    },
+    {
+      "id": "handle",
+      "q": "এর কি হাতল আছে?",
+      "pos": [
+        "handle",
+        "হাতল"
+      ],
+      "neg": []
+    },
+    {
+      "id": "cover",
+      "q": "এটি কি মাথা ঢাকে?",
+      "pos": [
+        "covers head",
+        "মাথা ঢাকে"
+      ],
+      "neg": []
+    },
+    {
+      "id": "paper",
+      "q": "এটি কি কাগজের তৈরি?",
+      "pos": [
+        "paper",
+        "কাগজ"
+      ],
+      "neg": []
+    },
+    {
+      "id": "pages",
+      "q": "এর কি পাতা বা পৃষ্ঠা আছে?",
+      "pos": [
+        "pages",
+        "পৃষ্ঠা",
+        "পাতা আছে"
+      ],
+      "neg": []
+    },
+    {
+      "id": "read",
+      "q": "এটি কি পড়ার কাজে লাগে?",
+      "pos": [
+        "read",
+        "reading",
+        "পড়ার",
+        "পড়ার",
+        "পড়ি",
+        "পড়ি"
+      ],
+      "neg": []
+    },
+    {
+      "id": "write",
+      "q": "এটি কি লেখার কাজে লাগে?",
+      "pos": [
+        "write",
+        "writing",
+        "লিখি",
+        "লেখার",
+        "লেখা"
+      ],
+      "neg": []
+    },
+    {
+      "id": "ink",
+      "q": "এতে কি কালি থাকে?",
+      "pos": [
+        "ink",
+        "কালি"
+      ],
+      "neg": []
+    },
+    {
+      "id": "graphite",
+      "q": "এতে কি গ্রাফাইটের শিস থাকে?",
+      "pos": [
+        "graphite",
+        "শিস"
+      ],
+      "neg": []
+    },
+    {
+      "id": "sit",
+      "q": "এটি কি বসার কাজে লাগে?",
+      "pos": [
+        "sit",
+        "sitting",
+        "বসার"
+      ],
+      "neg": []
+    },
+    {
+      "id": "furniture",
+      "q": "এটি কি আসবাবপত্র?",
+      "pos": [
+        "furniture",
+        "আসবাব"
+      ],
+      "neg": []
+    },
+    {
+      "id": "backrest",
+      "q": "এর কি পিঠ ঠেকানোর অংশ আছে?",
+      "pos": [
+        "backrest",
+        "পিঠ ঠেকানো"
+      ],
+      "neg": []
+    },
+    {
+      "id": "sleep",
+      "q": "এটি কি ঘুমানোর সঙ্গে সম্পর্কিত?",
+      "pos": [
+        "sleep",
+        "sleeping",
+        "ঘুম",
+        "শোয়ার",
+        "শোয়ার"
+      ],
+      "neg": []
+    },
+    {
+      "id": "container",
+      "q": "এতে কি কিছু রাখা যায়?",
+      "pos": [
+        "container",
+        "পাত্র",
+        "রাখা যায়",
+        "রাখা যায়"
+      ],
+      "neg": []
+    },
+    {
+      "id": "round",
+      "q": "এটি কি গোলাকার?",
+      "pos": [
+        "round",
+        "গোল",
+        "গোলাকার"
+      ],
+      "neg": []
+    },
+    {
+      "id": "foodhold",
+      "q": "এতে কি খাবার রাখা হয়?",
+      "pos": [
+        "holds food",
+        "খাবার রাখা",
+        "খাবার রাখি"
+      ],
+      "neg": []
+    },
+    {
+      "id": "drink",
+      "q": "এতে কি পানীয় পান করা হয়?",
+      "pos": [
+        "drink",
+        "drinking",
+        "পানীয়",
+        "চা খাই",
+        "চা পান"
+      ],
+      "neg": []
+    },
+    {
+      "id": "light",
+      "q": "এটি কি আলো দেয়?",
+      "pos": [
+        "light",
+        "আলো",
+        "আলো দেয়",
+        "আলো দেয়"
+      ],
+      "neg": []
+    },
+    {
+      "id": "cut",
+      "q": "এটি কি কাটার কাজে লাগে?",
+      "pos": [
+        "cut",
+        "cutting",
+        "কাটার"
+      ],
+      "neg": []
+    },
+    {
+      "id": "blade",
+      "q": "এর কি ধারালো ফলা আছে?",
+      "pos": [
+        "blade",
+        "ধারালো ফলা",
+        "ধারালো"
+      ],
+      "neg": []
+    },
+    {
+      "id": "transport",
+      "q": "এটি কি যাতায়াতের কাজে লাগে?",
+      "pos": [
+        "transport",
+        "vehicle",
+        "যাতায়াত",
+        "যাতায়াত",
+        "যানবাহন"
+      ],
+      "neg": []
+    },
+    {
+      "id": "float",
+      "q": "এটি কি জলে ভাসে?",
+      "pos": [
+        "floats",
+        "float",
+        "জলে ভাসে"
+      ],
+      "neg": []
+    },
+    {
+      "id": "wheels",
+      "q": "এর কি চাকা আছে?",
+      "pos": [
+        "wheel",
+        "wheels",
+        "চাকা"
+      ],
+      "neg": []
+    },
+    {
+      "id": "pedal",
+      "q": "এটি কি প্যাডেল দিয়ে চালানো হয়?",
+      "pos": [
+        "pedal",
+        "pedals",
+        "প্যাডেল"
+      ],
+      "neg": []
+    },
+    {
+      "id": "manypassengers",
+      "q": "এতে কি অনেক যাত্রী ওঠে?",
+      "pos": [
+        "many passengers",
+        "অনেক যাত্রী"
+      ],
+      "neg": []
+    },
+    {
+      "id": "learn",
+      "q": "এটি কি শেখার জায়গা?",
+      "pos": [
+        "learn",
+        "learning",
+        "পড়াশোনা",
+        "পড়াশোনা",
+        "শেখার জায়গা"
+      ],
+      "neg": []
+    },
+    {
+      "id": "children",
+      "q": "এখানে কি শিশুরা আসে?",
+      "pos": [
+        "children",
+        "শিশু",
+        "ছাত্রছাত্রী"
+      ],
+      "neg": []
+    },
+    {
+      "id": "buy",
+      "q": "এখানে কি কেনাকাটা হয়?",
+      "pos": [
+        "buy",
+        "shopping",
+        "কেনাকাটা"
+      ],
+      "neg": []
+    },
+    {
+      "id": "sell",
+      "q": "এখানে কি জিনিস বিক্রি হয়?",
+      "pos": [
+        "sell",
+        "selling",
+        "বিক্রি"
+      ],
+      "neg": []
+    },
+    {
+      "id": "people",
+      "q": "এখানে কি অনেক লোক থাকে?",
+      "pos": [
+        "people",
+        "লোকজন"
+      ],
+      "neg": []
+    },
+    {
+      "id": "rock",
+      "q": "এটি কি পাথরের তৈরি?",
+      "pos": [
+        "rock",
+        "পাথর"
+      ],
+      "neg": []
+    },
+    {
+      "id": "sky",
+      "q": "এটি কি আকাশে দেখা যায়?",
+      "pos": [
+        "sky",
+        "আকাশ"
+      ],
+      "neg": []
+    },
+    {
+      "id": "fall",
+      "q": "এটি কি আকাশ থেকে পড়ে?",
+      "pos": [
+        "falls from sky",
+        "আকাশ থেকে পড়ে",
+        "আকাশ থেকে পড়ে"
+      ],
+      "neg": []
+    },
+    {
+      "id": "wet",
+      "q": "এতে কি ভিজে যায়?",
+      "pos": [
+        "wet",
+        "ভিজে"
+      ],
+      "neg": []
+    },
+    {
+      "id": "hot",
+      "q": "এটি কি গরম?",
+      "pos": [
+        "hot",
+        "গরম",
+        "তাপ"
+      ],
+      "neg": []
+    },
+    {
+      "id": "day",
+      "q": "এটি কি দিনে দেখা যায়?",
+      "pos": [
+        "daytime",
+        "দিনে"
+      ],
+      "neg": []
+    },
+    {
+      "id": "night",
+      "q": "এটি কি রাতে দেখা যায়?",
+      "pos": [
+        "night",
+        "রাতে"
+      ],
+      "neg": []
+    },
+    {
+      "id": "small",
+      "q": "এটি কি ছোট?",
+      "pos": [
+        "small",
+        "ছোট"
+      ],
+      "neg": []
+    },
+    {
+      "id": "burn",
+      "q": "এটি কি পোড়ায়?",
+      "pos": [
+        "burn",
+        "burns",
+        "পোড়ায়",
+        "পোড়ায়"
+      ],
+      "neg": []
+    },
+    {
+      "id": "move",
+      "q": "এটি কি চলাফেরার কাজ?",
+      "pos": [
+        "move",
+        "movement",
+        "চলাফেরা"
+      ],
+      "neg": []
+    },
+    {
+      "id": "fast",
+      "q": "এটি কি দ্রুত চলার কাজ?",
+      "pos": [
+        "fast",
+        "quickly",
+        "দ্রুত",
+        "জোরে"
+      ],
+      "neg": []
+    },
+    {
+      "id": "legs",
+      "q": "এতে কি পা ব্যবহার হয়?",
+      "pos": [
+        "using legs",
+        "পা দিয়ে",
+        "পা দিয়ে"
+      ],
+      "neg": []
+    },
+    {
+      "id": "rest",
+      "q": "এটি কি বিশ্রামের সঙ্গে সম্পর্কিত?",
+      "pos": [
+        "rest",
+        "বিশ্রাম"
+      ],
+      "neg": []
+    },
+    {
+      "id": "hold",
+      "q": "এতে কি হাতে ধরে নেওয়া হয়?",
+      "pos": [
+        "hold",
+        "হাতে ধরে"
+      ],
+      "neg": []
+    },
+    {
+      "id": "clean",
+      "q": "এটি কি পরিষ্কার করার কাজ?",
+      "pos": [
+        "clean",
+        "cleaning",
+        "পরিষ্কার",
+        "পরিস্কার"
+      ],
+      "neg": []
+    },
+    {
+      "id": "branches",
+      "q": "এর কি ডালপালা আছে?",
+      "pos": [
+        "branches",
+        "ডালপালা",
+        "গাছের ডাল"
+      ],
+      "neg": []
+    },
+    {
+      "id": "roof",
+      "q": "এর কি ছাদ আছে?",
+      "pos": [
+        "roof",
+        "ছাদ"
+      ],
+      "neg": []
+    },
+    {
+      "id": "still",
+      "q": "এটির জল কি স্থির?",
+      "pos": [
+        "still water",
+        "স্থির জল",
+        "স্থির পানি"
+      ],
+      "neg": []
+    },
+    {
+      "id": "land",
+      "q": "এটি কি খোলা জমি?",
+      "pos": [
+        "open land",
+        "খোলা জমি",
+        "জমি"
+      ],
+      "neg": []
+    },
+    {
+      "id": "grass",
+      "q": "এখানে কি ঘাস আছে?",
+      "pos": [
+        "grass",
+        "ঘাস"
+      ],
+      "neg": []
+    },
+    {
+      "id": "domestic",
+      "q": "এটি কি গৃহপালিত?",
+      "pos": [
+        "domestic",
+        "গৃহপালিত",
+        "পোষা"
+      ],
+      "neg": []
+    }
+  ],
+  "description": "Curated concept profiles, independent of Koda lexical forms. Prototype attributes are not field annotations."
+}

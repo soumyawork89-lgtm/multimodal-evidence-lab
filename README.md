@@ -1,41 +1,21 @@
-# KodaKotha (কোড়া কথা) v7.5
-ICSSR-funded research prototype — Dr. Soumya Sankar Ghosh, VIT Bhopal University.
+# কোড়া কথা · KodaKotha v9.0 — Conversational Knowledge Discovery
 
-## Deployment
-Replace index.html in the existing GitHub Pages repository. It is standalone. The remaining files document the seed inventory and tests. Publish only field data cleared for release. Lexical edits and verification records are stored on the device; export them from Research tools to transfer or back them up. This is not a shared multi-user database.
+This is the complete merged release of v7.6, v8.0 and v9.0. Replace the current GitHub Pages `index.html` with this standalone HTML file. No intermediate installation or repository rename is needed. The JSON and CSV files are reference exports, not runtime dependencies. Existing local-storage keys are retained. Export existing user records before replacing the site, and publish field vocabulary only with appropriate research clearance.
 
-## Public use
-The three public pages remain Home, Explore words and How it works. Enter Bengali-script Koda or Roman forms. Exact word-only lookup retrieves a recorded meaning; independent clues activate lexical inference. Unknown forms lead to follow-up questions. Possible semantic concepts are not accepted lexical mappings. Both requested repetitive provenance sentences have been removed from results and packaged data. Provenance remains in research records, and existing field forms are not automatically speaker-verified.
+## What makes it different from exact-match retrieval?
+Known entries retrieve documented meanings. Uncertain lexical forms can use the original reliability-weighted interval inference engine. Unknown forms trigger Bengali follow-up questions, accept mixed-language descriptions and may suggest a concept from a separate local concept catalogue. Local concept profiles contain no invented Koda mappings. New in v9.0: after supplying descriptive clues, users can optionally select “অনলাইনে ধারণা খুঁজুন” to generate candidate concepts dynamically through English and Bengali Wikipedia Action API search. The application displays matched description terms, a source excerpt and link, and a tentative interpretation or competing candidates. It can ask for further observations and search again. In the absence of supporting evidence it withholds a prediction or retains the observation for later review.
 
-## Research extensions
-- Feature-class-weighted edit distance (rule-based approximation, not an acoustic model).
-- Bengali/English clause and attribute matching, including limited negation and multi-clue descriptions. Not unrestricted semantic understanding.
-- Adaptive attribute questions use weighted binary entropy and candidate coverage. Multiple answers contribute to the contextual channel, not independent modalities. Users can skip a question.
-- Live evidence-quality-dependent support widths; heuristic and not statistically calibrated. Original fixed-width decision function retained for controlled reference testing.
-- Comparative benchmark: exact retrieval, approximate form matching, point fusion, point fusion with abstention, paper-style interval fusion, adaptive-width fusion, and a scripted oracle-question extension. The first six use the same synthetic observations; the seventh receives up to three additional synthetic attribute answers. Report coverage, selective accuracy, false commitment and mean questions. The benchmark uses original form similarity scores as a common input, not a test of phonological feature-model improvements.
-- Unknown-word observations can be sent to the review queue. Nothing is added automatically. A researcher must enter a confirmed meaning and independent confirmation record to add a lexical mapping. Raw contextual/visual clues are not automatically enrolled as verified cues. The system cannot authenticate a speaker or confirmation record. Manual lexicon editing remains available for documented vocabulary.
-- Saved pre-verification predictions can be compared to subsequent confirmed concepts. The review sample is not an independent test set. Reliability estimates use top-score correctness and a small prior; at least 20 reviewed cases per channel are required before optional application. No such field observations are bundled.
-- Photo-reference matching and RGB processing retained; no general object recognition. Speech enrollment remains a future provision.
+Online lookup sends extracted search terms only on an explicit click (the UI shows which terms will be sent); no audio, images, lexical database or full transcript is transmitted. Do not enter personal or sensitive information. The target lexical form is excluded from search terms. Internet access is required only for the external retrieval path. If unavailable, local inference remains usable. Wikipedia article retrieval is implemented using the public Action API with `origin=*`; source excerpts remain attributed to their source. No API key is necessary. API documentation: https://www.mediawiki.org/wiki/API:Search and https://www.mediawiki.org/wiki/Extension:TextExtracts.
 
-These features are post-paper prototype extensions, not results reported in the submitted manuscript. Natural Koda speech, natural images, speaker-verified evaluation, calibration and independent comparison are outstanding. GitHub deployment and native local-storage persistence have not been tested here.
+The external layer is open-ended candidate retrieval and heuristic term-overlap ranking, not a general language model, calibrated probability model or guarantee of arbitrary concept discovery. Automatic external hypotheses require multiple matched terms, a score threshold and separation from competitors; ambiguous or explicitly negated input suppresses automatic external hypotheses. An external candidate is always a tentative concept, not a lexical ACCEPT. No new mapping becomes active without a recorded researcher/speaker confirmation. The original closed-set interval fusion engine and research controls are preserved; dynamic retrieval is a separate post-submission development, not part of the published simulation.
 
-## v7.2 — Bengali–English conversational edition
+## Try these workflows
+1. হেঁন্দে → documented black meaning.
+2. মের্ম → answer ঘাস খাচ্ছে → evidence-supported goat inference.
+3. ঝুমঝুমকা (invented form, not a Koda word) → It has four legs. → It has a long trunk and large ears. → tentative elephant from the independent local catalogue.
+4. Another invented word → It tells time using the shadow cast by the sun. → select অনলাইনে ধারণা খুঁজুন. Sundial is a plausible candidate, subject to live retrieval and ranking. This workflow was tested using a mocked API response, not a live Wikipedia query.
+5. Save a tentative association for verification; use Research tools / Lexical verification to record independent confirmation before adding it to the lexicon.
 
-Enter the target Koda lexical form in Bengali script or Roman transcription. Describe the observation in Bengali, English or a combination, using words, phrases or sentences. Examples: `grazing`, `এটা grass খায়`, `It eats grass, চারটি পা আছে`. The conversation retains multiple answers; typed yes/no, uncertainty (`জানি না`, `not sure`), correction (`সংশোধন: ...`, `correction: ...`) and undo are supported. An unknown form may receive a tentative concept only when independent semantic evidence converges. A confirmed lexical mapping still requires independent review. Repeated contextual replies are one context channel, not multiple independent modalities.
+The public interface remains word-first, with animated bilingual cover, simple navigation, no public inventory statistics and no computational pipeline. Research tools preserve the field inventory, verification, comparative tests and future speech provision. Educational effectiveness, natural-data accuracy and general-purpose object recognition remain unvalidated.
 
-The parser is a local bilingual rule/attribute matcher, not unrestricted multilingual natural-language understanding. It handles selected inflections, synonyms, code-switched patterns and simple clause-local negation. It cannot translate arbitrary sentences in Koda, reliably handle all complex negation or discourse, or infer meanings outside the knowledge base. Keep the target lexical form distinct from the free-text description. Prior paper simulation and verification tools remain available. GitHub deployment is not performed by this package.
-
-## v7.3 — Word-first conversation and Koda education
-The initial search now shows only the lexical-form field; descriptions are collected during follow-up dialogue. Advanced observation editing is hidden from normal search and can be opened only through explicit review or visual-upload actions. Known words can also enter a conversation through Add clues. The landing page and How it works describe potential teacher-guided vocabulary exploration and home-language learning. These are intended educational uses, not demonstrated learning outcomes.
-
-## v7.5 — Cleaner dialogue
-Removed the standalone clue expander from the public search. Follow-up questions remain active; requested evidence editing can be closed.
-
-## v7.5 — Unknown-word notice
-An unmatched word first displays a bilingual Word not found notice, followed by the existing adaptive dialogue. Exact matches and ambiguous recorded entries are handled separately.
-
-## Bilingual cover and first message
-The Bengali/English cover includes original inline SVG conversation and educational illustrations and an explicitly illustrative sample dialogue. The first no-exact-match message is in Bengali and is displayed before the first question. The existing inference, verification, and language-learning functions are unchanged.
-
-## v7.6 branding
-KodaKotha is the public name. The warm bilingual cover has a replayable illustrative dialogue and supports reduced-motion preferences. Inference and stored database identifiers are retained from v7.5.
+Developed by Dr. Soumya Sankar Ghosh, VIT Bhopal University. Funded by the Indian Council of Social Science Research (ICSSR), New Delhi.
