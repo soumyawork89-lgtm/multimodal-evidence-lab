@@ -1,19 +1,19 @@
-﻿row,bengali_gloss,english,koda_roman_provisional,bengali_ipa_approximate,status,source_or_note
-1,বাড়ি,house,oɽ,baɽi,active low confidence,"Handwritten sheet: low-confidence reading অড় (?); provisional Roman form, NOT verified IPA. Context/visual cues are constructed."
-2,পুকুর,pond,pukhri,pukur,active provisional,Handwritten sheet; tentative reading পুখরি; verify with speaker. Cues are illustrative.
-3,গাছ,tree,daru,ɡatʃʰ,active provisional,Handwritten sheet; provisional Roman rendering. Context and visual cues are illustrative.
-4,ছাগল,goat,merom,tʃʰaɡol,active provisional,Handwritten sheet; provisional Roman rendering. Context and visual cues are illustrative.
-5,নদী (?),river,tiri,nɔd̪i,active low confidence,"Handwritten sheet: low-confidence reading টিরি (?); provisional Roman form, NOT verified IPA. Context/visual cues are constructed."
-6,পাখি,bird,oɽe,pakʰi,active low confidence,"Handwritten sheet: low-confidence reading অড়ে (?); provisional Roman form, NOT verified IPA. Context/visual cues are constructed."
-7,হাঁস,duck,geɽe,hãʃ,active provisional,Handwritten sheet; tentative reading গেড়ে; verify with speaker. Cues are illustrative.
-8,মুরগি,hen,sim,murɡi,active provisional,Handwritten sheet; provisional Roman rendering. Context and visual cues are illustrative.
-9,বিড়াল,cat,pusi,biɽal,active provisional,Handwritten sheet; tentative reading পুসি; verify with speaker. Cues are illustrative.
-10,কুকুর,dog,sita,kukur,active provisional,Handwritten sheet; tentative reading সিতা; verify with speaker. Cues are illustrative.
-11,মাঠ (?),field,loroŋ,maʈʰ,active low confidence,"Handwritten sheet: low-confidence reading লরং (?); provisional Roman form, NOT verified IPA. Context/visual cues are constructed."
-12,মাছ,fish,haku,matʃʰ,active provisional,Handwritten sheet; provisional Roman rendering. Context and visual cues are illustrative.
-13,হনুমান,langur,maru,honuman,active low confidence,"Handwritten sheet: low-confidence reading মারু (?); provisional Roman form, NOT verified IPA. Context/visual cues are constructed."
-14,মন্দির / থান,shrine,,,pending confirmation,"Koda form needs confirmation; retained here, excluded from inference."
-15,ইঁদুর,rat,eʈia,ĩd̪ur,active low confidence,"Handwritten sheet: low-confidence reading এটিয়া (?); provisional Roman form, NOT verified IPA. Context/visual cues are constructed."
-16,শিয়াল,jackal,tuyu,ʃial,active provisional,Handwritten sheet; tentative reading তুয়ু; verify with speaker. Cues are illustrative.
-17,মাছি,fly,roko,matʃʰi,active low confidence,"Handwritten sheet: low-confidence reading রকো (?); provisional Roman form, NOT verified IPA. Context/visual cues are constructed."
-2a,পুকুর,pond,,,alternate pending,The first form pukhri is provisionally active; confirm the alternative separately.
+﻿row,bengali_gloss,english,koda_roman_provisional,bengali_ipa_approximate,status,source_or_note,koda_bengali_script_provisional
+1,বাড়ি,house,oɽ,baɽi,active low confidence,"Handwritten sheet: low-confidence reading অড় (?); provisional Roman form, NOT verified IPA. Context/visual cues are constructed.",অড়
+2,পুকুর,pond,pukhri,pukur,active provisional,Handwritten sheet; tentative reading পুখরি; verify with speaker. Cues are illustrative.,পুখরি
+3,গাছ,tree,daru,ɡatʃʰ,active provisional,Handwritten sheet; provisional Roman rendering. Context and visual cues are illustrative.,দারু
+4,ছাগল,goat,merom,tʃʰaɡol,active provisional,Handwritten sheet; provisional Roman rendering. Context and visual cues are illustrative.,মেরম
+5,নদী (?),river,tiri,nɔd̪i,active low confidence,"Handwritten sheet: low-confidence reading টিরি (?); provisional Roman form, NOT verified IPA. Context/visual cues are constructed.",টিরি
+6,পাখি,bird,oɽe,pakʰi,active low confidence,"Handwritten sheet: low-confidence reading অড়ে (?); provisional Roman form, NOT verified IPA. Context/visual cues are constructed.",অড়ে
+7,হাঁস,duck,geɽe,hãʃ,active provisional,Handwritten sheet; tentative reading গেড়ে; verify with speaker. Cues are illustrative.,গেড়ে
+8,মুরগি,hen,sim,murɡi,active provisional,Handwritten sheet; provisional Roman rendering. Context and visual cues are illustrative.,সিম
+9,বিড়াল,cat,pusi,biɽal,active provisional,Handwritten sheet; tentative reading পুসি; verify with speaker. Cues are illustrative.,পুসি
+10,কুকুর,dog,sita,kukur,active provisional,Handwritten sheet; tentative reading সিতা; verify with speaker. Cues are illustrative.,সিতা
+11,মাঠ (?),field,loroŋ,maʈʰ,active low confidence,"Handwritten sheet: low-confidence reading লরং (?); provisional Roman form, NOT verified IPA. Context/visual cues are constructed.",লরং
+12,মাছ,fish,haku,matʃʰ,active provisional,Handwritten sheet; provisional Roman rendering. Context and visual cues are illustrative.,হাকু
+13,হনুমান,langur,maru,honuman,active low confidence,"Handwritten sheet: low-confidence reading মারু (?); provisional Roman form, NOT verified IPA. Context/visual cues are constructed.",মারু
+14,মন্দির / থান,shrine,,,pending confirmation,"Koda form needs confirmation; retained here, excluded from inference.",
+15,ইঁদুর,rat,eʈia,ĩd̪ur,active low confidence,"Handwritten sheet: low-confidence reading এটিয়া (?); provisional Roman form, NOT verified IPA. Context/visual cues are constructed.",এটিয়া
+16,শিয়াল,jackal,tuyu,ʃial,active provisional,Handwritten sheet; tentative reading তুয়ু; verify with speaker. Cues are illustrative.,তুয়ু
+17,মাছি,fly,roko,matʃʰi,active low confidence,"Handwritten sheet: low-confidence reading রকো (?); provisional Roman form, NOT verified IPA. Context/visual cues are constructed.",রকো
+2a,পুকুর,pond,,,alternate pending,The first form pukhri is provisionally active; confirm the alternative separately.,

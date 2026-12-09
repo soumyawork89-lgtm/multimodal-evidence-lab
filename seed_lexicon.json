@@ -9,14 +9,35 @@
     "context": [
       "coal",
       "charcoal",
-      "night"
+      "night",
+      "কয়লা",
+      "কয়লার মতো",
+      "কয়লার মতো কালো",
+      "চারকোল",
+      "অন্ধকার",
+      "রাত",
+      "কালো রং"
     ],
     "visual": [
       "black",
-      "dark"
+      "dark",
+      "কালো"
     ],
     "source": "Submitted manuscript; illustrative cue/RGB prototypes added for app",
-    "templates": []
+    "templates": [],
+    "script": "হেঁন্দে",
+    "bnGloss": "কালো",
+    "bnContext": [
+      "কয়লা",
+      "কয়লার মতো",
+      "কয়লার মতো কালো",
+      "চারকোল",
+      "অন্ধকার",
+      "রাত",
+      "কালো রং"
+    ],
+    "scriptAliases": [],
+    "scriptNote": "Provisional Bengali-script representation; verify with a Koda speaker."
   },
   {
     "id": "k2",
@@ -28,13 +49,30 @@
     "context": [
       "milk",
       "snow",
-      "cotton"
+      "cotton",
+      "দুধ",
+      "বরফ",
+      "তুলো",
+      "সাদা রং"
     ],
     "visual": [
-      "white"
+      "white",
+      "সাদা"
     ],
     "source": "Submitted manuscript; illustrative cue/RGB prototypes added for app",
-    "templates": []
+    "templates": [],
+    "script": "পুণ্ডি",
+    "bnGloss": "সাদা",
+    "bnContext": [
+      "দুধ",
+      "বরফ",
+      "তুলো",
+      "সাদা রং"
+    ],
+    "scriptAliases": [
+      "পুন্ডি"
+    ],
+    "scriptNote": "Provisional Bengali-script representation; verify with a Koda speaker."
   },
   {
     "id": "k3",
@@ -46,13 +84,32 @@
     "context": [
       "turmeric",
       "banana",
-      "sunflower"
+      "sunflower",
+      "হলুদ",
+      "হলুদের গুঁড়ো",
+      "কলা",
+      "সূর্যমুখী",
+      "হলুদ রং"
     ],
     "visual": [
-      "yellow"
+      "yellow",
+      "হলুদ"
     ],
     "source": "Submitted manuscript; illustrative cue/RGB prototypes added for app",
-    "templates": []
+    "templates": [],
+    "script": "সাসাং",
+    "bnGloss": "হলুদ",
+    "bnContext": [
+      "হলুদ",
+      "হলুদের গুঁড়ো",
+      "কলা",
+      "সূর্যমুখী",
+      "হলুদ রং"
+    ],
+    "scriptAliases": [
+      "সাসাঙ"
+    ],
+    "scriptNote": "Provisional Bengali-script representation; verify with a Koda speaker."
   },
   {
     "id": "k4",
@@ -64,13 +121,30 @@
     "context": [
       "leaf",
       "grass",
-      "vegetation"
+      "vegetation",
+      "পাতা",
+      "সবুজ পাতা",
+      "ঘাস",
+      "সবুজ রং",
+      "গাছের পাতা"
     ],
     "visual": [
-      "green"
+      "green",
+      "সবুজ"
     ],
     "source": "Submitted manuscript; illustrative cue/RGB prototypes added for app",
-    "templates": []
+    "templates": [],
+    "script": "হারেরিয়ে",
+    "bnGloss": "সবুজ",
+    "bnContext": [
+      "পাতা",
+      "সবুজ পাতা",
+      "ঘাস",
+      "সবুজ রং",
+      "গাছের পাতা"
+    ],
+    "scriptAliases": [],
+    "scriptNote": "Provisional Bengali-script representation; verify with a Koda speaker."
   },
   {
     "id": "k5",
@@ -82,13 +156,28 @@
     "context": [
       "bark",
       "soil",
-      "wood"
+      "wood",
+      "গাছের ছাল",
+      "মাটি",
+      "কাঠ",
+      "বাদামি রং"
     ],
     "visual": [
-      "brown"
+      "brown",
+      "বাদামি"
     ],
     "source": "Submitted manuscript; illustrative cue/RGB prototypes added for app",
-    "templates": []
+    "templates": [],
+    "script": "গিরু",
+    "bnGloss": "বাদামি",
+    "bnContext": [
+      "গাছের ছাল",
+      "মাটি",
+      "কাঠ",
+      "বাদামি রং"
+    ],
+    "scriptAliases": [],
+    "scriptNote": "Provisional Bengali-script representation; verify with a Koda speaker."
   },
   {
     "id": "k6",
@@ -100,13 +189,30 @@
     "context": [
       "blood",
       "rose",
-      "tomato"
+      "tomato",
+      "রক্ত",
+      "গোলাপ",
+      "টমেটো",
+      "লাল রং"
     ],
     "visual": [
-      "red"
+      "red",
+      "লাল"
     ],
     "source": "Submitted manuscript; illustrative cue/RGB prototypes added for app",
-    "templates": []
+    "templates": [],
+    "script": "আড়া",
+    "bnGloss": "লাল",
+    "bnContext": [
+      "রক্ত",
+      "গোলাপ",
+      "টমেটো",
+      "লাল রং"
+    ],
+    "scriptAliases": [
+      "আড়াঃ"
+    ],
+    "scriptNote": "Provisional Bengali-script representation; verify with a Koda speaker."
   },
   {
     "id": "k7",
@@ -119,14 +225,35 @@
       "leaves",
       "branches",
       "trunk",
-      "forest"
+      "forest",
+      "পাতা",
+      "ডাল",
+      "গাছের ডাল",
+      "কাণ্ড",
+      "বন",
+      "জঙ্গল",
+      "গাছের পাতা"
     ],
     "visual": [
       "tree",
-      "plant"
+      "plant",
+      "গাছ"
     ],
     "source": "Handwritten sheet; provisional Roman rendering. Context and visual cues are illustrative.",
-    "templates": []
+    "templates": [],
+    "script": "দারু",
+    "bnGloss": "গাছ",
+    "bnContext": [
+      "পাতা",
+      "ডাল",
+      "গাছের ডাল",
+      "কাণ্ড",
+      "বন",
+      "জঙ্গল",
+      "গাছের পাতা"
+    ],
+    "scriptAliases": [],
+    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
   },
   {
     "id": "k8",
@@ -139,13 +266,42 @@
       "grazing",
       "grass",
       "farm",
-      "milk"
+      "milk",
+      "ঘাস খাচ্ছে",
+      "ঘাস খায়",
+      "ঘাস খায়",
+      "ঘাস খাওয়া",
+      "ঘাস খাওয়া",
+      "চরে বেড়ায়",
+      "চরে বেড়ায়",
+      "চারণ",
+      "ঘাস",
+      "দুধ",
+      "খামার"
     ],
     "visual": [
-      "goat"
+      "goat",
+      "ছাগল"
     ],
     "source": "Handwritten sheet; provisional Roman rendering. Context and visual cues are illustrative.",
-    "templates": []
+    "templates": [],
+    "script": "মেরম",
+    "bnGloss": "ছাগল",
+    "bnContext": [
+      "ঘাস খাচ্ছে",
+      "ঘাস খায়",
+      "ঘাস খায়",
+      "ঘাস খাওয়া",
+      "ঘাস খাওয়া",
+      "চরে বেড়ায়",
+      "চরে বেড়ায়",
+      "চারণ",
+      "ঘাস",
+      "দুধ",
+      "খামার"
+    ],
+    "scriptAliases": [],
+    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
   },
   {
     "id": "k9",
@@ -158,14 +314,37 @@
       "eggs",
       "feathers",
       "coop",
-      "farm"
+      "farm",
+      "ডিম",
+      "ডিম পাড়ে",
+      "ডিম পাড়ে",
+      "ডিম পাড়ছে",
+      "ডিম পাড়ছে",
+      "খাঁচা",
+      "পালক",
+      "খামার"
     ],
     "visual": [
       "hen",
-      "chicken"
+      "chicken",
+      "মুরগি"
     ],
     "source": "Handwritten sheet; provisional Roman rendering. Context and visual cues are illustrative.",
-    "templates": []
+    "templates": [],
+    "script": "সিম",
+    "bnGloss": "মুরগি",
+    "bnContext": [
+      "ডিম",
+      "ডিম পাড়ে",
+      "ডিম পাড়ে",
+      "ডিম পাড়ছে",
+      "ডিম পাড়ছে",
+      "খাঁচা",
+      "পালক",
+      "খামার"
+    ],
+    "scriptAliases": [],
+    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
   },
   {
     "id": "k10",
@@ -178,13 +357,36 @@
       "swimming",
       "water",
       "pond",
-      "river"
+      "river",
+      "জলে সাঁতার কাটছে",
+      "পানিতে সাঁতার কাটছে",
+      "সাঁতার",
+      "জল",
+      "পানি",
+      "পুকুর",
+      "নদী",
+      "জলে থাকে"
     ],
     "visual": [
-      "fish"
+      "fish",
+      "মাছ"
     ],
     "source": "Handwritten sheet; provisional Roman rendering. Context and visual cues are illustrative.",
-    "templates": []
+    "templates": [],
+    "script": "হাকু",
+    "bnGloss": "মাছ",
+    "bnContext": [
+      "জলে সাঁতার কাটছে",
+      "পানিতে সাঁতার কাটছে",
+      "সাঁতার",
+      "জল",
+      "পানি",
+      "পুকুর",
+      "নদী",
+      "জলে থাকে"
+    ],
+    "scriptAliases": [],
+    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
   },
   {
     "id": "k11",
@@ -197,14 +399,33 @@
       "meowing",
       "pet",
       "whiskers",
-      "house"
+      "house",
+      "মিউ মিউ",
+      "মিউমিউ",
+      "মিউ",
+      "গোঁফ",
+      "পোষা প্রাণী",
+      "বাড়ি"
     ],
     "visual": [
       "cat",
-      "kitten"
+      "kitten",
+      "বিড়াল"
     ],
     "source": "Handwritten sheet; tentative reading পুসি; verify with speaker. Cues are illustrative.",
-    "templates": []
+    "templates": [],
+    "script": "পুসি",
+    "bnGloss": "বিড়াল",
+    "bnContext": [
+      "মিউ মিউ",
+      "মিউমিউ",
+      "মিউ",
+      "গোঁফ",
+      "পোষা প্রাণী",
+      "বাড়ি"
+    ],
+    "scriptAliases": [],
+    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
   },
   {
     "id": "k12",
@@ -217,14 +438,35 @@
       "barking",
       "pet",
       "guarding",
-      "house"
+      "house",
+      "ঘেউ ঘেউ",
+      "ঘেউঘেউ",
+      "ঘেউ",
+      "পাহারা দেয়",
+      "পাহারা দেয়",
+      "পোষা প্রাণী",
+      "বাড়ি"
     ],
     "visual": [
       "dog",
-      "puppy"
+      "puppy",
+      "কুকুর"
     ],
     "source": "Handwritten sheet; tentative reading সিতা; verify with speaker. Cues are illustrative.",
-    "templates": []
+    "templates": [],
+    "script": "সিতা",
+    "bnGloss": "কুকুর",
+    "bnContext": [
+      "ঘেউ ঘেউ",
+      "ঘেউঘেউ",
+      "ঘেউ",
+      "পাহারা দেয়",
+      "পাহারা দেয়",
+      "পোষা প্রাণী",
+      "বাড়ি"
+    ],
+    "scriptAliases": [],
+    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
   },
   {
     "id": "k13",
@@ -237,14 +479,37 @@
       "water",
       "fish",
       "swimming",
-      "bank"
+      "bank",
+      "জল",
+      "পানি",
+      "মাছ",
+      "সাঁতার",
+      "পাড়",
+      "পাড়",
+      "জলাশয়",
+      "জলাশয়"
     ],
     "visual": [
       "pond",
-      "waterbody"
+      "waterbody",
+      "পুকুর"
     ],
     "source": "Handwritten sheet; tentative reading পুখরি; verify with speaker. Cues are illustrative.",
-    "templates": []
+    "templates": [],
+    "script": "পুখরি",
+    "bnGloss": "পুকুর",
+    "bnContext": [
+      "জল",
+      "পানি",
+      "মাছ",
+      "সাঁতার",
+      "পাড়",
+      "পাড়",
+      "জলাশয়",
+      "জলাশয়"
+    ],
+    "scriptAliases": [],
+    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
   },
   {
     "id": "k14",
@@ -257,13 +522,36 @@
       "swimming",
       "water",
       "feathers",
-      "pond"
+      "pond",
+      "জলে সাঁতার কাটে",
+      "পানিতে সাঁতার কাটে",
+      "সাঁতার",
+      "পালক",
+      "পুকুর",
+      "জল",
+      "পানি"
     ],
     "visual": [
-      "duck"
+      "duck",
+      "হাঁস"
     ],
     "source": "Handwritten sheet; tentative reading গেড়ে; verify with speaker. Cues are illustrative.",
-    "templates": []
+    "templates": [],
+    "script": "গেড়ে",
+    "bnGloss": "হাঁস",
+    "bnContext": [
+      "জলে সাঁতার কাটে",
+      "পানিতে সাঁতার কাটে",
+      "সাঁতার",
+      "পালক",
+      "পুকুর",
+      "জল",
+      "পানি"
+    ],
+    "scriptAliases": [
+      "গেড়ে"
+    ],
+    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
   },
   {
     "id": "k15",
@@ -276,13 +564,34 @@
       "wild",
       "forest",
       "howling",
-      "night"
+      "night",
+      "বন্য প্রাণী",
+      "জঙ্গল",
+      "বন",
+      "হুক্কাহুয়া",
+      "হুক্কাহুয়া",
+      "রাত"
     ],
     "visual": [
-      "jackal"
+      "jackal",
+      "শিয়াল"
     ],
     "source": "Handwritten sheet; tentative reading তুয়ু; verify with speaker. Cues are illustrative.",
-    "templates": []
+    "templates": [],
+    "script": "তুয়ু",
+    "bnGloss": "শিয়াল",
+    "bnContext": [
+      "বন্য প্রাণী",
+      "জঙ্গল",
+      "বন",
+      "হুক্কাহুয়া",
+      "হুক্কাহুয়া",
+      "রাত"
+    ],
+    "scriptAliases": [
+      "তুয়ু"
+    ],
+    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
   },
   {
     "id": "k16",
@@ -295,14 +604,35 @@
       "roof",
       "wall",
       "home",
-      "door"
+      "door",
+      "ছাদ",
+      "দেয়াল",
+      "দেয়াল",
+      "দরজা",
+      "ঘর",
+      "বাসস্থান"
     ],
     "visual": [
       "house",
-      "home"
+      "home",
+      "বাড়ি"
     ],
     "source": "Handwritten sheet: low-confidence reading অড় (?); provisional Roman form, NOT verified IPA. Context/visual cues are constructed.",
-    "templates": []
+    "templates": [],
+    "script": "অড়",
+    "bnGloss": "বাড়ি",
+    "bnContext": [
+      "ছাদ",
+      "দেয়াল",
+      "দেয়াল",
+      "দরজা",
+      "ঘর",
+      "বাসস্থান"
+    ],
+    "scriptAliases": [
+      "অড়"
+    ],
+    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
   },
   {
     "id": "k17",
@@ -315,14 +645,35 @@
       "flowing water",
       "bank",
       "water",
-      "current"
+      "current",
+      "বয়ে যাওয়া জল",
+      "বয়ে যাওয়া জল",
+      "স্রোত",
+      "প্রবাহিত জল",
+      "জল",
+      "পানি",
+      "তীর"
     ],
     "visual": [
       "river",
-      "stream"
+      "stream",
+      "নদী"
     ],
     "source": "Handwritten sheet: low-confidence reading টিরি (?); provisional Roman form, NOT verified IPA. Context/visual cues are constructed.",
-    "templates": []
+    "templates": [],
+    "script": "টিরি",
+    "bnGloss": "নদী",
+    "bnContext": [
+      "বয়ে যাওয়া জল",
+      "বয়ে যাওয়া জল",
+      "স্রোত",
+      "প্রবাহিত জল",
+      "জল",
+      "পানি",
+      "তীর"
+    ],
+    "scriptAliases": [],
+    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
   },
   {
     "id": "k18",
@@ -335,13 +686,36 @@
       "wings",
       "feathers",
       "flying",
-      "nest"
+      "nest",
+      "ডানা",
+      "পালক",
+      "উড়ছে",
+      "উড়ছে",
+      "উড়ে",
+      "উড়ে",
+      "বাসা"
     ],
     "visual": [
-      "bird"
+      "bird",
+      "পাখি"
     ],
     "source": "Handwritten sheet: low-confidence reading অড়ে (?); provisional Roman form, NOT verified IPA. Context/visual cues are constructed.",
-    "templates": []
+    "templates": [],
+    "script": "অড়ে",
+    "bnGloss": "পাখি",
+    "bnContext": [
+      "ডানা",
+      "পালক",
+      "উড়ছে",
+      "উড়ছে",
+      "উড়ে",
+      "উড়ে",
+      "বাসা"
+    ],
+    "scriptAliases": [
+      "অড়ে"
+    ],
+    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
   },
   {
     "id": "k19",
@@ -354,13 +728,30 @@
       "crops",
       "grass",
       "open land",
-      "farming"
+      "farming",
+      "ফসল",
+      "ঘাস",
+      "খোলা জমি",
+      "চাষ",
+      "কৃষিকাজ"
     ],
     "visual": [
-      "field"
+      "field",
+      "মাঠ"
     ],
     "source": "Handwritten sheet: low-confidence reading লরং (?); provisional Roman form, NOT verified IPA. Context/visual cues are constructed.",
-    "templates": []
+    "templates": [],
+    "script": "লরং",
+    "bnGloss": "মাঠ",
+    "bnContext": [
+      "ফসল",
+      "ঘাস",
+      "খোলা জমি",
+      "চাষ",
+      "কৃষিকাজ"
+    ],
+    "scriptAliases": [],
+    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
   },
   {
     "id": "k20",
@@ -373,13 +764,30 @@
       "trees",
       "tail",
       "forest",
-      "branches"
+      "branches",
+      "গাছ",
+      "লেজ",
+      "জঙ্গল",
+      "বন",
+      "ডাল"
     ],
     "visual": [
-      "langur"
+      "langur",
+      "হনুমান"
     ],
     "source": "Handwritten sheet: low-confidence reading মারু (?); provisional Roman form, NOT verified IPA. Context/visual cues are constructed.",
-    "templates": []
+    "templates": [],
+    "script": "মারু",
+    "bnGloss": "হনুমান",
+    "bnContext": [
+      "গাছ",
+      "লেজ",
+      "জঙ্গল",
+      "বন",
+      "ডাল"
+    ],
+    "scriptAliases": [],
+    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
   },
   {
     "id": "k21",
@@ -392,14 +800,33 @@
       "rodent",
       "grain",
       "burrow",
-      "tail"
+      "tail",
+      "গর্ত",
+      "শস্য",
+      "ধান",
+      "লেজ",
+      "ইঁদুরজাতীয় প্রাণী"
     ],
     "visual": [
       "rat",
-      "mouse"
+      "mouse",
+      "ইঁদুর"
     ],
     "source": "Handwritten sheet: low-confidence reading এটিয়া (?); provisional Roman form, NOT verified IPA. Context/visual cues are constructed.",
-    "templates": []
+    "templates": [],
+    "script": "এটিয়া",
+    "bnGloss": "ইঁদুর",
+    "bnContext": [
+      "গর্ত",
+      "শস্য",
+      "ধান",
+      "লেজ",
+      "ইঁদুরজাতীয় প্রাণী"
+    ],
+    "scriptAliases": [
+      "এটিয়া"
+    ],
+    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
   },
   {
     "id": "k22",
@@ -412,12 +839,29 @@
       "insect",
       "wings",
       "buzzing",
-      "food"
+      "food",
+      "পোকা",
+      "ডানা",
+      "ভনভন",
+      "ভন ভন",
+      "খাবার"
     ],
     "visual": [
-      "fly"
+      "fly",
+      "মাছি"
     ],
     "source": "Handwritten sheet: low-confidence reading রকো (?); provisional Roman form, NOT verified IPA. Context/visual cues are constructed.",
-    "templates": []
+    "templates": [],
+    "script": "রকো",
+    "bnGloss": "মাছি",
+    "bnContext": [
+      "পোকা",
+      "ডানা",
+      "ভনভন",
+      "ভন ভন",
+      "খাবার"
+    ],
+    "scriptAliases": [],
+    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
   }
 ]
