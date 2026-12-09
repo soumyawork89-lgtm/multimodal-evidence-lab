@@ -1,11 +1,20 @@
-# Multimodal Evidence Lab v6.1
+# Multimodal Evidence Lab v7.1
 ICSSR-funded research prototype — Dr. Soumya Sankar Ghosh, VIT Bhopal University.
 
-Deploy: upload index.html (standalone) to the existing GitHub Pages repository root. The other files document the seed inventory. No external API is required. Existing local browser vocabulary is retained. Export backups before clearing browser storage. Only publish field vocabulary cleared for release.
+## Deployment
+Replace index.html in the existing GitHub Pages repository. It is standalone. The remaining files document the seed inventory and tests. Publish only field data cleared for release. Lexical edits and verification records are stored on the device; export them from Research tools to transfer or back them up. This is not a shared multi-user database.
 
-Enter a Koda word in Bengali script or Roman form. Exact matches with no clues return recorded meanings, not inferred decisions. With independent clues, the original interval fusion and abstention engine evaluates documented candidate meanings. The application can ask sequential questions in Bengali for context, visual evidence and cross-language equivalents. Skip unavailable clues. The How it works tab runs live comparisons against exact-match retrieval on the same candidate set. The unknown-word example uses an invented test string, not a documented word.
+## Public use
+The three public pages remain Home, Explore words and How it works. Enter Bengali-script Koda or Roman forms. Exact word-only lookup retrieves a recorded meaning; independent clues activate lexical inference. Unknown forms lead to follow-up questions. Possible semantic concepts are not accepted lexical mappings. Both requested repetitive provenance sentences have been removed from results and packaged data. Provenance remains in research records, and existing field forms are not automatically speaker-verified.
 
-For unfamiliar forms with maximum recorded-form similarity below 0.5 and no active speech evidence, a separate semantic-only suggestion uses at least two active meaning channels and the same weighted interval separation rule. At least two scores must be >= 0.65 and none below 0.35 for the selected concept. These are prototype safeguards, not the submitted paper's method. A suggested concept remains UNRESOLVED as a lexical mapping. It is not added automatically. The new-entry editor permits manual documentation after verification. Context descriptions use phrase matching; photo matching requires enrolled references; speech remains a future provision. No general object recognition or discovery of unrepresented concepts is claimed.
+## Research extensions
+- Feature-class-weighted edit distance (rule-based approximation, not an acoustic model).
+- Bengali/English clause and attribute matching, including limited negation and multi-clue descriptions. Not unrestricted semantic understanding.
+- Adaptive attribute questions use weighted binary entropy and candidate coverage. Multiple answers contribute to the contextual channel, not independent modalities. Users can skip a question.
+- Live evidence-quality-dependent support widths; heuristic and not statistically calibrated. Original fixed-width decision function retained for controlled reference testing.
+- Comparative benchmark: exact retrieval, approximate form matching, point fusion, point fusion with abstention, paper-style interval fusion, adaptive-width fusion, and a scripted oracle-question extension. The first six use the same synthetic observations; the seventh receives up to three additional synthetic attribute answers. Report coverage, selective accuracy, false commitment and mean questions. The benchmark uses original form similarity scores as a common input, not a test of phonological feature-model improvements.
+- Unknown-word observations can be sent to the review queue. Nothing is added automatically. A researcher must enter a confirmed meaning and independent confirmation record to add a lexical mapping. Raw contextual/visual clues are not automatically enrolled as verified cues. The system cannot authenticate a speaker or confirmation record. Manual lexicon editing remains available for documented vocabulary.
+- Saved pre-verification predictions can be compared to subsequent confirmed concepts. The review sample is not an independent test set. Reliability estimates use top-score correctness and a small prior; at least 20 reviewed cases per channel are required before optional application. No such field observations are bundled.
+- Photo-reference matching and RGB processing retained; no general object recognition. Speech enrollment remains a future provision.
 
-
-Interface: Home, Explore words and How it works are the only main pages. Lexicon, field notes, visual references, future speech, tests and settings are under Research tools. The comparison is collapsed by default for ordinary search, and opens in live demonstrations. The public footer contains attribution and funding only.
+These features are post-paper prototype extensions, not results reported in the submitted manuscript. Natural Koda speech, natural images, speaker-verified evaluation, calibration and independent comparison are outstanding. GitHub deployment and native local-storage persistence have not been tested here.

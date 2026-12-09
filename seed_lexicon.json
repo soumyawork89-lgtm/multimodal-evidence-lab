@@ -37,7 +37,7 @@
       "কালো রং"
     ],
     "scriptAliases": [],
-    "scriptNote": "Provisional Bengali-script representation; verify with a Koda speaker."
+    "scriptNote": ""
   },
   {
     "id": "k2",
@@ -72,7 +72,7 @@
     "scriptAliases": [
       "পুন্ডি"
     ],
-    "scriptNote": "Provisional Bengali-script representation; verify with a Koda speaker."
+    "scriptNote": ""
   },
   {
     "id": "k3",
@@ -109,7 +109,7 @@
     "scriptAliases": [
       "সাসাঙ"
     ],
-    "scriptNote": "Provisional Bengali-script representation; verify with a Koda speaker."
+    "scriptNote": ""
   },
   {
     "id": "k4",
@@ -144,7 +144,7 @@
       "গাছের পাতা"
     ],
     "scriptAliases": [],
-    "scriptNote": "Provisional Bengali-script representation; verify with a Koda speaker."
+    "scriptNote": ""
   },
   {
     "id": "k5",
@@ -177,7 +177,7 @@
       "বাদামি রং"
     ],
     "scriptAliases": [],
-    "scriptNote": "Provisional Bengali-script representation; verify with a Koda speaker."
+    "scriptNote": ""
   },
   {
     "id": "k6",
@@ -212,7 +212,7 @@
     "scriptAliases": [
       "আড়াঃ"
     ],
-    "scriptNote": "Provisional Bengali-script representation; verify with a Koda speaker."
+    "scriptNote": ""
   },
   {
     "id": "k7",
@@ -239,7 +239,7 @@
       "plant",
       "গাছ"
     ],
-    "source": "Handwritten sheet; provisional Roman rendering. Context and visual cues are illustrative.",
+    "source": "Field vocabulary notes",
     "templates": [],
     "script": "দারু",
     "bnGloss": "গাছ",
@@ -253,7 +253,7 @@
       "গাছের পাতা"
     ],
     "scriptAliases": [],
-    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
+    "scriptNote": ""
   },
   {
     "id": "k8",
@@ -283,7 +283,7 @@
       "goat",
       "ছাগল"
     ],
-    "source": "Handwritten sheet; provisional Roman rendering. Context and visual cues are illustrative.",
+    "source": "Field vocabulary notes",
     "templates": [],
     "script": "মেরম",
     "bnGloss": "ছাগল",
@@ -301,7 +301,7 @@
       "খামার"
     ],
     "scriptAliases": [],
-    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
+    "scriptNote": ""
   },
   {
     "id": "k9",
@@ -329,7 +329,7 @@
       "chicken",
       "মুরগি"
     ],
-    "source": "Handwritten sheet; provisional Roman rendering. Context and visual cues are illustrative.",
+    "source": "Field vocabulary notes",
     "templates": [],
     "script": "সিম",
     "bnGloss": "মুরগি",
@@ -344,7 +344,7 @@
       "খামার"
     ],
     "scriptAliases": [],
-    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
+    "scriptNote": ""
   },
   {
     "id": "k10",
@@ -371,7 +371,7 @@
       "fish",
       "মাছ"
     ],
-    "source": "Handwritten sheet; provisional Roman rendering. Context and visual cues are illustrative.",
+    "source": "Field vocabulary notes",
     "templates": [],
     "script": "হাকু",
     "bnGloss": "মাছ",
@@ -386,7 +386,7 @@
       "জলে থাকে"
     ],
     "scriptAliases": [],
-    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
+    "scriptNote": ""
   },
   {
     "id": "k11",
@@ -425,7 +425,7 @@
       "বাড়ি"
     ],
     "scriptAliases": [],
-    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
+    "scriptNote": ""
   },
   {
     "id": "k12",
@@ -466,7 +466,7 @@
       "বাড়ি"
     ],
     "scriptAliases": [],
-    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
+    "scriptNote": ""
   },
   {
     "id": "k13",
@@ -509,7 +509,7 @@
       "জলাশয়"
     ],
     "scriptAliases": [],
-    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
+    "scriptNote": ""
   },
   {
     "id": "k14",
@@ -551,7 +551,7 @@
     "scriptAliases": [
       "গেড়ে"
     ],
-    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
+    "scriptNote": ""
   },
   {
     "id": "k15",
@@ -591,7 +591,7 @@
     "scriptAliases": [
       "তুয়ু"
     ],
-    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
+    "scriptNote": ""
   },
   {
     "id": "k16",
@@ -632,7 +632,7 @@
     "scriptAliases": [
       "অড়"
     ],
-    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
+    "scriptNote": ""
   },
   {
     "id": "k17",
@@ -673,7 +673,7 @@
       "তীর"
     ],
     "scriptAliases": [],
-    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
+    "scriptNote": ""
   },
   {
     "id": "k18",
@@ -715,7 +715,7 @@
     "scriptAliases": [
       "অড়ে"
     ],
-    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
+    "scriptNote": ""
   },
   {
     "id": "k19",
@@ -751,7 +751,7 @@
       "কৃষিকাজ"
     ],
     "scriptAliases": [],
-    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
+    "scriptNote": ""
   },
   {
     "id": "k20",
@@ -787,7 +787,7 @@
       "ডাল"
     ],
     "scriptAliases": [],
-    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
+    "scriptNote": ""
   },
   {
     "id": "k21",
@@ -826,7 +826,7 @@
     "scriptAliases": [
       "এটিয়া"
     ],
-    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
+    "scriptNote": ""
   },
   {
     "id": "k22",
@@ -862,6 +862,6 @@
       "খাবার"
     ],
     "scriptAliases": [],
-    "scriptNote": "Provisional reading in Bengali script from the field-note inventory; verify with a Koda speaker."
+    "scriptNote": ""
   }
 ]

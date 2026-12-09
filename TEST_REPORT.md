@@ -1,16 +1,17 @@
-# v6.0 functional checks
-Chromium via Playwright, embedded HTML and local-storage adapter (direct file navigation blocked in test environment). No JavaScript errors in tested paths.
+# v7.1 functional checks
 
-- Live exact-match comparison: মেরম → recorded Goat.
-- Incomplete word মের্ম + ঘাস খাচ্ছে → ACCEPT Goat; exact-match comparison: no match.
-- মেরম + ডিম পাড়ছে + visual মুরগি + gloss ছাগল → UNRESOLVED; exact-match comparison returns Goat.
-- Invented form ঝুমঝুমকা → UNRESOLVED, sequential contextual question.
-- Invented form + ঘাস খাচ্ছে → UNRESOLVED, visual follow-up.
-- Add independently observed label ছাগল → tentative Goat concept, lexical decision remains UNRESOLVED.
-- হেঁন্দে → recorded Black.
-- Skip question → next unused clue.
+Executed with headless Chromium and an in-memory localStorage adapter because direct file and URL navigation were blocked in the test environment. No external resources needed. No JavaScript page errors in these tests.
 
-Tests demonstrate UI and decision behavior in constructed scenarios. No natural-data accuracy claim, native storage persistence or live GitHub deployment tested. Seed forms remain provisional. Existing simulation controls retained, not rerun for this update.
+- হেঁন্দে: recorded lexical lookup.
+- মের্ম + ঘাস খাচ্ছে: accepted GOAT.
+- মেরম + ঘাস খায় না: contextual GOAT support 0; unresolved.
+- মেরম + ডিম পাড়ছে + visual মুরগি + gloss ছাগল: unresolved.
+- Unknown synthetic form ঝুমঝুমকা + ঘাস খাচ্ছে: unresolved; adaptive question offered.
+- Same unknown form + visual ছাগল: tentative GOAT concept; lexical decision remains unresolved.
+- হাকু + জলে সাঁতার কাটছে + gloss মাছ: accepted FISH.
+- Adaptive yes/no answer recorded in context state and exported result.
+- Review queue: synthetic QA record stayed pending without adding an entry, then added only after explicit simulated researcher confirmation. No real speaker verification was performed. Reliability application remained disabled with insufficient reviewed cases.
+- Matched synthetic benchmark completed 1,920 observations (16 candidates, 20 repetitions, six conditions), each evaluated by seven models: 13,440 model-result records. The UI comparative table rendered 42 rows in a separate smoke test with a synthetic added entry. Oracle answers are synthetic extra evidence; this is not a field test or evidence of superior performance.
+- Exact requested provenance strings absent in the packaged files. Ordinary results no longer print per-entry source/script-note paragraphs.
 
-## v6.1 interface regression
-Chromium with storage adapter: three visible public navigation buttons; all six research pages reachable via the menu; menu closes on selection and Escape; desktop and 390px mobile navigation checked. Exact Bengali lookup, approximate-form contextual inference, conflicting clues, unknown-word sequential questioning and tentative-concept output passed. Comparison collapsed for ordinary lookup and expanded for demonstrations. No JavaScript errors observed. Direct file navigation was blocked by the test environment; live GitHub deployment and native persistence remain unverified.
+Native browser storage persistence, hosting, real audio/image recognition and empirical language validation were not tested. No simulated review records are included in the distributed seed.
