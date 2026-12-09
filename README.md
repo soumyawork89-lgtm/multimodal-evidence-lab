@@ -19,3 +19,6 @@ The external layer is open-ended candidate retrieval and heuristic term-overlap 
 The public interface remains word-first, with animated bilingual cover, simple navigation, no public inventory statistics and no computational pipeline. Research tools preserve the field inventory, verification, comparative tests and future speech provision. Educational effectiveness, natural-data accuracy and general-purpose object recognition remain unvalidated.
 
 Developed by Dr. Soumya Sankar Ghosh, VIT Bhopal University. Funded by the Indian Council of Social Science Research (ICSSR), New Delhi.
+
+## v9.1 — Conversational response wording
+Adds natural Bengali prediction sentences to the animated cover and live lexical and concept results. Exact lookup is explicitly described as documented; unknown-word concept hypotheses remain unverified. No inference algorithm changes or unified interval extension are included in this wording release.

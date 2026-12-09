@@ -12,3 +12,6 @@ Chromium browser assertions executed with a localStorage adapter and mocked exte
 - Contradictory trunk/no trunk observations: no tentative concept from local catalogue.
 
 The test screenshot uses invented fixture data for the external response. These are functional tests, not accuracy estimates, and not live Wikipedia validation. Network DNS and localhost navigation are blocked in this environment. Actual GitHub deployment, native localStorage persistence, live API connectivity/results, natural field observations, and educational outcomes have not been verified. The original paper results remain separate.
+
+## v9.1 wording regression
+The v9.0 test sequence was re-executed successfully. Additional assertions verified the Bengali predicted-form sentence for মের্ম → মেরম, the recorded-meaning wording for exact lookup, the tentative হাতি and সূর্যঘড়ি concept responses, and the replayed cover animation. No browser page errors. External responses remain mocked; the inference algorithms were not modified.
