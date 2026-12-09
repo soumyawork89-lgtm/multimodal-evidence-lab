@@ -1,4 +1,4 @@
-# Multimodal Evidence Lab v7.2
+# Multimodal Evidence Lab v7.3
 ICSSR-funded research prototype — Dr. Soumya Sankar Ghosh, VIT Bhopal University.
 
 ## Deployment
@@ -24,3 +24,6 @@ These features are post-paper prototype extensions, not results reported in the 
 Enter the target Koda lexical form in Bengali script or Roman transcription. Describe the observation in Bengali, English or a combination, using words, phrases or sentences. Examples: `grazing`, `এটা grass খায়`, `It eats grass, চারটি পা আছে`. The conversation retains multiple answers; typed yes/no, uncertainty (`জানি না`, `not sure`), correction (`সংশোধন: ...`, `correction: ...`) and undo are supported. An unknown form may receive a tentative concept only when independent semantic evidence converges. A confirmed lexical mapping still requires independent review. Repeated contextual replies are one context channel, not multiple independent modalities.
 
 The parser is a local bilingual rule/attribute matcher, not unrestricted multilingual natural-language understanding. It handles selected inflections, synonyms, code-switched patterns and simple clause-local negation. It cannot translate arbitrary sentences in Koda, reliably handle all complex negation or discourse, or infer meanings outside the knowledge base. Keep the target lexical form distinct from the free-text description. Prior paper simulation and verification tools remain available. GitHub deployment is not performed by this package.
+
+## v7.3 — Word-first conversation and Koda education
+The initial search now shows only the lexical-form field; descriptions are collected during follow-up dialogue. Advanced observation editing remains collapsed under More clues. Known words can also enter a conversation through Add clues. The landing page and How it works describe potential teacher-guided vocabulary exploration and home-language learning. These are intended educational uses, not demonstrated learning outcomes.

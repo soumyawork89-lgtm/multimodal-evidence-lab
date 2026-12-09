@@ -1,4 +1,4 @@
-# v7.2 functional test report
+# v7.3 functional test report
 
 Browser: Chromium headless, Playwright, inline page with in-memory storage adapter. Direct file navigation blocked by environment policy, so native storage persistence and GitHub hosting were not verified.
 
@@ -18,3 +18,6 @@ Browser: Chromium headless, Playwright, inline page with in-memory storage adapt
 | ঝুমঝুমকা | maybe goat or dog | UNRESOLVED |
 
 The unknown-word string is invented for testing. The UI was exercised through three submitted responses: `It eats grass`, `চারটি পা আছে and it has horns`, `I saw a goat / ছাগল`. Context accumulated across turns, a tentative concept was returned after independent visual-label evidence, and undo removed that evidence and the tentative concept. The existing verification queue was tested using a synthetic confirmation record (not genuine speaker validation). Seven-model synthetic benchmark completed. Exact lookup, original incomplete-form and conflict regression cases also passed. No JavaScript page errors were observed. These are functional checks, not empirical accuracy measurements.
+
+## v7.3 regression and UI checks
+All 12 v7.2 test cases and the three-turn dialogue/undo sequence were rerun successfully. New UI assertions passed for hidden initial context editor, direct Bengali word lookup, Add clues conversation from recorded BLACK and GOAT, mixed-language contextual inference, editing prior observations, clearing clues on new lexical input, visible education description, and narrow mobile viewport without horizontal overflow. No JavaScript page errors. These tests used the same storage adapter; they do not establish speaker validation or educational effectiveness.
