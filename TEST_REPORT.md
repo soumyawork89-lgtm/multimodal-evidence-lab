@@ -15,3 +15,6 @@ The test screenshot uses invented fixture data for the external response. These 
 
 ## v9.1 wording regression
 The v9.0 test sequence was re-executed successfully. Additional assertions verified the Bengali predicted-form sentence for মের্ম → মেরম, the recorded-meaning wording for exact lookup, the tentative হাতি and সূর্যঘড়ি concept responses, and the replayed cover animation. No browser page errors. External responses remain mocked; the inference algorithms were not modified.
+
+## v9.2 browser regression (9 December 2026)
+Chromium headless with in-memory storage adapter: PASS for boka + it is adj + বুদ্ধি কম এবং ভুল সিদ্ধান্ত নেয় → tentative foolish (no accepted lexical mapping); undo; verb, adverb, pronoun and particle question routing; POS correction; partial Koda goat form; exact black lookup; elephant semantic inference; no page errors. External retrieval was not retested live. Non-noun external retrieval is suppressed. No fixed question cap.

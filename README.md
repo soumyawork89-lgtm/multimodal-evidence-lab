@@ -22,3 +22,6 @@ Developed by Dr. Soumya Sankar Ghosh, VIT Bhopal University. Funded by the India
 
 ## v9.1 — Conversational response wording
 Adds natural Bengali prediction sentences to the animated cover and live lexical and concept results. Exact lookup is explicitly described as documented; unknown-word concept hypotheses remain unverified. No inference algorithm changes or unified interval extension are included in this wording release.
+
+## v9.2 — grammatical routing
+Explicit adjective, verb, adverb, pronoun and particle cues route questions away from noun categories. A small curated property inventory supports tentative adjective concepts. No fixed question count. External retrieval is optional, requires sufficiently descriptive terms and a user click, and is currently suppressed for explicitly non-noun inputs to prevent entity misclassification. Non-noun semantic coverage is limited; no complete POS-aware external inference engine is claimed.
