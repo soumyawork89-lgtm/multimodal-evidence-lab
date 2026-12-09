@@ -18,3 +18,6 @@ The v9.0 test sequence was re-executed successfully. Additional assertions verif
 
 ## v9.2 browser regression (9 December 2026)
 Chromium headless with in-memory storage adapter: PASS for boka + it is adj + বুদ্ধি কম এবং ভুল সিদ্ধান্ত নেয় → tentative foolish (no accepted lexical mapping); undo; verb, adverb, pronoun and particle question routing; POS correction; partial Koda goat form; exact black lookup; elephant semantic inference; no page errors. External retrieval was not retested live. Non-noun external retrieval is suppressed. No fixed question cap.
+
+## v9.3 — four consecutive binary replies
+Chromium with in-memory storage adapter: PASS. Typed yes/না/হ্যাঁ/no after adjective identification activates prediction checkpoint on reply four, not earlier; question panel closes, ambiguous input remains UNRESOLVED and standalone binary replies to open questions do not enter semantic context. Undo restores streak three and questioning; a descriptive reply resets streak and permits tentative FOOLISH. Mixed typed and button replies count. New word resets streak. Existing partial goat, exact black and independent elephant examples passed. No page errors. External lookup remains consent-based and non-noun external lookup remains disabled. Live external retrieval and GitHub deployment not verified.

@@ -25,3 +25,6 @@ Adds natural Bengali prediction sentences to the animated cover and live lexical
 
 ## v9.2 — grammatical routing
 Explicit adjective, verb, adverb, pronoun and particle cues route questions away from noun categories. A small curated property inventory supports tentative adjective concepts. No fixed question count. External retrieval is optional, requires sufficiently descriptive terms and a user click, and is currently suppressed for explicitly non-noun inputs to prevent entity misclassification. Non-noun semantic coverage is limited; no complete POS-aware external inference engine is claimed.
+
+## v9.3 — four binary replies
+After four consecutive standalone affirmative/negative replies (including mixed yes/no and Bengali equivalents), evaluate accumulated evidence using existing decision rules; stop repetitive questioning. A binary reply to an open question is logged but not treated as semantic evidence. If unresolved, permit an optional descriptive clue, consent-based external retrieval when eligible, or verification. A nonbinary reply or new session resets the streak; undo recalculates it. No forced lexical prediction or lowered confidence threshold.
