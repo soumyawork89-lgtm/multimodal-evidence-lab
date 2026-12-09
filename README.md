@@ -1,4 +1,4 @@
-# Multimodal Evidence Lab v7.4
+# Multimodal Evidence Lab v7.5
 ICSSR-funded research prototype — Dr. Soumya Sankar Ghosh, VIT Bhopal University.
 
 ## Deployment
@@ -28,5 +28,11 @@ The parser is a local bilingual rule/attribute matcher, not unrestricted multili
 ## v7.3 — Word-first conversation and Koda education
 The initial search now shows only the lexical-form field; descriptions are collected during follow-up dialogue. Advanced observation editing is hidden from normal search and can be opened only through explicit review or visual-upload actions. Known words can also enter a conversation through Add clues. The landing page and How it works describe potential teacher-guided vocabulary exploration and home-language learning. These are intended educational uses, not demonstrated learning outcomes.
 
-## v7.4 — Cleaner dialogue
+## v7.5 — Cleaner dialogue
 Removed the standalone clue expander from the public search. Follow-up questions remain active; requested evidence editing can be closed.
+
+## v7.5 — Unknown-word notice
+An unmatched word first displays a bilingual Word not found notice, followed by the existing adaptive dialogue. Exact matches and ambiguous recorded entries are handled separately.
+
+## Bilingual cover and first message
+The Bengali/English cover includes original inline SVG conversation and educational illustrations and an explicitly illustrative sample dialogue. The first no-exact-match message is in Bengali and is displayed before the first question. The existing inference, verification, and language-learning functions are unchanged.

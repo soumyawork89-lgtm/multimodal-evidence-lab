@@ -24,3 +24,6 @@ All 12 v7.2 test cases and the three-turn dialogue/undo sequence were rerun succ
 
 ## v7.4 UI regression
 Chromium with in-memory storage adapter: normal search hides the standalone advanced evidence section; known word lookup, contextual dialogue, review and close, new word reset, unknown word conversation and mobile layout passed. No JavaScript errors. GitHub deployment and native storage persistence remain unverified.
+
+## v7.5 bilingual cover and dialogue checks
+Chromium headless with the existing in-memory storage adapter: both inline illustrations and Bengali/English cover text visible; no-match Bengali notice visible above the first question; duplicate initial output card hidden in ordinary search; known BLACK and GOAT lookup, conversational inference, clue review, reset, mobile no-overflow and subsequent conversation passed. The v7.2 conversation test was rerun: three-turn mixed-language dialogue returned tentative goat, undo removed the concept; no JavaScript page errors. No live GitHub deployment, native storage persistence or educational efficacy testing.
