@@ -1,4 +1,4 @@
-# Multimodal Evidence Lab v7.1
+# Multimodal Evidence Lab v7.2
 ICSSR-funded research prototype — Dr. Soumya Sankar Ghosh, VIT Bhopal University.
 
 ## Deployment
@@ -18,3 +18,9 @@ The three public pages remain Home, Explore words and How it works. Enter Bengal
 - Photo-reference matching and RGB processing retained; no general object recognition. Speech enrollment remains a future provision.
 
 These features are post-paper prototype extensions, not results reported in the submitted manuscript. Natural Koda speech, natural images, speaker-verified evaluation, calibration and independent comparison are outstanding. GitHub deployment and native local-storage persistence have not been tested here.
+
+## v7.2 — Bengali–English conversational edition
+
+Enter the target Koda lexical form in Bengali script or Roman transcription. Describe the observation in Bengali, English or a combination, using words, phrases or sentences. Examples: `grazing`, `এটা grass খায়`, `It eats grass, চারটি পা আছে`. The conversation retains multiple answers; typed yes/no, uncertainty (`জানি না`, `not sure`), correction (`সংশোধন: ...`, `correction: ...`) and undo are supported. An unknown form may receive a tentative concept only when independent semantic evidence converges. A confirmed lexical mapping still requires independent review. Repeated contextual replies are one context channel, not multiple independent modalities.
+
+The parser is a local bilingual rule/attribute matcher, not unrestricted multilingual natural-language understanding. It handles selected inflections, synonyms, code-switched patterns and simple clause-local negation. It cannot translate arbitrary sentences in Koda, reliably handle all complex negation or discourse, or infer meanings outside the knowledge base. Keep the target lexical form distinct from the free-text description. Prior paper simulation and verification tools remain available. GitHub deployment is not performed by this package.
