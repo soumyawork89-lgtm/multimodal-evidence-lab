@@ -1,4 +1,4 @@
-# Multimodal Evidence Lab v7.5
+# KodaKotha (কোড়া কথা) v7.5
 ICSSR-funded research prototype — Dr. Soumya Sankar Ghosh, VIT Bhopal University.
 
 ## Deployment
@@ -36,3 +36,6 @@ An unmatched word first displays a bilingual Word not found notice, followed by 
 
 ## Bilingual cover and first message
 The Bengali/English cover includes original inline SVG conversation and educational illustrations and an explicitly illustrative sample dialogue. The first no-exact-match message is in Bengali and is displayed before the first question. The existing inference, verification, and language-learning functions are unchanged.
+
+## v7.6 branding
+KodaKotha is the public name. The warm bilingual cover has a replayable illustrative dialogue and supports reduced-motion preferences. Inference and stored database identifiers are retained from v7.5.

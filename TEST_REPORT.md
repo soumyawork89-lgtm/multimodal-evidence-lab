@@ -27,3 +27,6 @@ Chromium with in-memory storage adapter: normal search hides the standalone adva
 
 ## v7.5 bilingual cover and dialogue checks
 Chromium headless with the existing in-memory storage adapter: both inline illustrations and Bengali/English cover text visible; no-match Bengali notice visible above the first question; duplicate initial output card hidden in ordinary search; known BLACK and GOAT lookup, conversational inference, clue review, reset, mobile no-overflow and subsequent conversation passed. The v7.2 conversation test was rerun: three-turn mixed-language dialogue returned tentative goat, undo removed the concept; no JavaScript page errors. No live GitHub deployment, native storage persistence or educational efficacy testing.
+
+## v7.6 branding regression
+Chromium with an in-memory storage adapter: animated message reveal and replay verified; Bengali unknown notice precedes the first follow-up; known black and goat lookup, contextual inference, clearing old clues, review controls and mobile search width checks passed without JavaScript exceptions. Existing inference algorithm and data are unchanged. Native file navigation is blocked by the test environment; actual GitHub deployment and persistence were not tested.
