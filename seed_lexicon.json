@@ -1,0 +1,423 @@
+[
+  {
+    "id": "k1",
+    "word": "hẽnde",
+    "meaning": "black",
+    "domain": "Colors",
+    "bn": "kalo",
+    "rgb": "#151515",
+    "context": [
+      "coal",
+      "charcoal",
+      "night"
+    ],
+    "visual": [
+      "black",
+      "dark"
+    ],
+    "source": "Submitted manuscript; illustrative cue/RGB prototypes added for app",
+    "templates": []
+  },
+  {
+    "id": "k2",
+    "word": "puṇḍi",
+    "meaning": "white",
+    "domain": "Colors",
+    "bn": "ʃada",
+    "rgb": "#f5f5f5",
+    "context": [
+      "milk",
+      "snow",
+      "cotton"
+    ],
+    "visual": [
+      "white"
+    ],
+    "source": "Submitted manuscript; illustrative cue/RGB prototypes added for app",
+    "templates": []
+  },
+  {
+    "id": "k3",
+    "word": "sasaŋ",
+    "meaning": "yellow",
+    "domain": "Colors",
+    "bn": "holud",
+    "rgb": "#f5d020",
+    "context": [
+      "turmeric",
+      "banana",
+      "sunflower"
+    ],
+    "visual": [
+      "yellow"
+    ],
+    "source": "Submitted manuscript; illustrative cue/RGB prototypes added for app",
+    "templates": []
+  },
+  {
+    "id": "k4",
+    "word": "hareriye",
+    "meaning": "green",
+    "domain": "Colors",
+    "bn": "ʃobudʒ",
+    "rgb": "#25843b",
+    "context": [
+      "leaf",
+      "grass",
+      "vegetation"
+    ],
+    "visual": [
+      "green"
+    ],
+    "source": "Submitted manuscript; illustrative cue/RGB prototypes added for app",
+    "templates": []
+  },
+  {
+    "id": "k5",
+    "word": "giru",
+    "meaning": "brown",
+    "domain": "Colors",
+    "bn": "badami",
+    "rgb": "#865738",
+    "context": [
+      "bark",
+      "soil",
+      "wood"
+    ],
+    "visual": [
+      "brown"
+    ],
+    "source": "Submitted manuscript; illustrative cue/RGB prototypes added for app",
+    "templates": []
+  },
+  {
+    "id": "k6",
+    "word": "ɑɽɑʔ",
+    "meaning": "red",
+    "domain": "Colors",
+    "bn": "lal",
+    "rgb": "#cf262b",
+    "context": [
+      "blood",
+      "rose",
+      "tomato"
+    ],
+    "visual": [
+      "red"
+    ],
+    "source": "Submitted manuscript; illustrative cue/RGB prototypes added for app",
+    "templates": []
+  },
+  {
+    "id": "k7",
+    "word": "daru",
+    "meaning": "tree",
+    "domain": "Objects & animals",
+    "bn": "ɡatʃʰ",
+    "rgb": null,
+    "context": [
+      "leaves",
+      "branches",
+      "trunk",
+      "forest"
+    ],
+    "visual": [
+      "tree",
+      "plant"
+    ],
+    "source": "Handwritten sheet; provisional Roman rendering. Context and visual cues are illustrative.",
+    "templates": []
+  },
+  {
+    "id": "k8",
+    "word": "merom",
+    "meaning": "goat",
+    "domain": "Objects & animals",
+    "bn": "tʃʰaɡol",
+    "rgb": null,
+    "context": [
+      "grazing",
+      "grass",
+      "farm",
+      "milk"
+    ],
+    "visual": [
+      "goat"
+    ],
+    "source": "Handwritten sheet; provisional Roman rendering. Context and visual cues are illustrative.",
+    "templates": []
+  },
+  {
+    "id": "k9",
+    "word": "sim",
+    "meaning": "hen",
+    "domain": "Objects & animals",
+    "bn": "murɡi",
+    "rgb": null,
+    "context": [
+      "eggs",
+      "feathers",
+      "coop",
+      "farm"
+    ],
+    "visual": [
+      "hen",
+      "chicken"
+    ],
+    "source": "Handwritten sheet; provisional Roman rendering. Context and visual cues are illustrative.",
+    "templates": []
+  },
+  {
+    "id": "k10",
+    "word": "haku",
+    "meaning": "fish",
+    "domain": "Objects & animals",
+    "bn": "matʃʰ",
+    "rgb": null,
+    "context": [
+      "swimming",
+      "water",
+      "pond",
+      "river"
+    ],
+    "visual": [
+      "fish"
+    ],
+    "source": "Handwritten sheet; provisional Roman rendering. Context and visual cues are illustrative.",
+    "templates": []
+  },
+  {
+    "id": "k11",
+    "word": "pusi",
+    "meaning": "cat",
+    "domain": "Objects & animals",
+    "bn": "biɽal",
+    "rgb": null,
+    "context": [
+      "meowing",
+      "pet",
+      "whiskers",
+      "house"
+    ],
+    "visual": [
+      "cat",
+      "kitten"
+    ],
+    "source": "Handwritten sheet; tentative reading পুসি; verify with speaker. Cues are illustrative.",
+    "templates": []
+  },
+  {
+    "id": "k12",
+    "word": "sita",
+    "meaning": "dog",
+    "domain": "Objects & animals",
+    "bn": "kukur",
+    "rgb": null,
+    "context": [
+      "barking",
+      "pet",
+      "guarding",
+      "house"
+    ],
+    "visual": [
+      "dog",
+      "puppy"
+    ],
+    "source": "Handwritten sheet; tentative reading সিতা; verify with speaker. Cues are illustrative.",
+    "templates": []
+  },
+  {
+    "id": "k13",
+    "word": "pukhri",
+    "meaning": "pond",
+    "domain": "Objects & animals",
+    "bn": "pukur",
+    "rgb": null,
+    "context": [
+      "water",
+      "fish",
+      "swimming",
+      "bank"
+    ],
+    "visual": [
+      "pond",
+      "waterbody"
+    ],
+    "source": "Handwritten sheet; tentative reading পুখরি; verify with speaker. Cues are illustrative.",
+    "templates": []
+  },
+  {
+    "id": "k14",
+    "word": "geɽe",
+    "meaning": "duck",
+    "domain": "Objects & animals",
+    "bn": "hãʃ",
+    "rgb": null,
+    "context": [
+      "swimming",
+      "water",
+      "feathers",
+      "pond"
+    ],
+    "visual": [
+      "duck"
+    ],
+    "source": "Handwritten sheet; tentative reading গেড়ে; verify with speaker. Cues are illustrative.",
+    "templates": []
+  },
+  {
+    "id": "k15",
+    "word": "tuyu",
+    "meaning": "jackal",
+    "domain": "Objects & animals",
+    "bn": "ʃial",
+    "rgb": null,
+    "context": [
+      "wild",
+      "forest",
+      "howling",
+      "night"
+    ],
+    "visual": [
+      "jackal"
+    ],
+    "source": "Handwritten sheet; tentative reading তুয়ু; verify with speaker. Cues are illustrative.",
+    "templates": []
+  },
+  {
+    "id": "k16",
+    "word": "oɽ",
+    "meaning": "house",
+    "domain": "Objects & animals",
+    "bn": "baɽi",
+    "rgb": null,
+    "context": [
+      "roof",
+      "wall",
+      "home",
+      "door"
+    ],
+    "visual": [
+      "house",
+      "home"
+    ],
+    "source": "Handwritten sheet: low-confidence reading অড় (?); provisional Roman form, NOT verified IPA. Context/visual cues are constructed.",
+    "templates": []
+  },
+  {
+    "id": "k17",
+    "word": "tiri",
+    "meaning": "river",
+    "domain": "Objects & animals",
+    "bn": "nɔd̪i",
+    "rgb": null,
+    "context": [
+      "flowing water",
+      "bank",
+      "water",
+      "current"
+    ],
+    "visual": [
+      "river",
+      "stream"
+    ],
+    "source": "Handwritten sheet: low-confidence reading টিরি (?); provisional Roman form, NOT verified IPA. Context/visual cues are constructed.",
+    "templates": []
+  },
+  {
+    "id": "k18",
+    "word": "oɽe",
+    "meaning": "bird",
+    "domain": "Objects & animals",
+    "bn": "pakʰi",
+    "rgb": null,
+    "context": [
+      "wings",
+      "feathers",
+      "flying",
+      "nest"
+    ],
+    "visual": [
+      "bird"
+    ],
+    "source": "Handwritten sheet: low-confidence reading অড়ে (?); provisional Roman form, NOT verified IPA. Context/visual cues are constructed.",
+    "templates": []
+  },
+  {
+    "id": "k19",
+    "word": "loroŋ",
+    "meaning": "field",
+    "domain": "Objects & animals",
+    "bn": "maʈʰ",
+    "rgb": null,
+    "context": [
+      "crops",
+      "grass",
+      "open land",
+      "farming"
+    ],
+    "visual": [
+      "field"
+    ],
+    "source": "Handwritten sheet: low-confidence reading লরং (?); provisional Roman form, NOT verified IPA. Context/visual cues are constructed.",
+    "templates": []
+  },
+  {
+    "id": "k20",
+    "word": "maru",
+    "meaning": "langur",
+    "domain": "Objects & animals",
+    "bn": "honuman",
+    "rgb": null,
+    "context": [
+      "trees",
+      "tail",
+      "forest",
+      "branches"
+    ],
+    "visual": [
+      "langur"
+    ],
+    "source": "Handwritten sheet: low-confidence reading মারু (?); provisional Roman form, NOT verified IPA. Context/visual cues are constructed.",
+    "templates": []
+  },
+  {
+    "id": "k21",
+    "word": "eʈia",
+    "meaning": "rat",
+    "domain": "Objects & animals",
+    "bn": "ĩd̪ur",
+    "rgb": null,
+    "context": [
+      "rodent",
+      "grain",
+      "burrow",
+      "tail"
+    ],
+    "visual": [
+      "rat",
+      "mouse"
+    ],
+    "source": "Handwritten sheet: low-confidence reading এটিয়া (?); provisional Roman form, NOT verified IPA. Context/visual cues are constructed.",
+    "templates": []
+  },
+  {
+    "id": "k22",
+    "word": "roko",
+    "meaning": "fly",
+    "domain": "Objects & animals",
+    "bn": "matʃʰi",
+    "rgb": null,
+    "context": [
+      "insect",
+      "wings",
+      "buzzing",
+      "food"
+    ],
+    "visual": [
+      "fly"
+    ],
+    "source": "Handwritten sheet: low-confidence reading রকো (?); provisional Roman form, NOT verified IPA. Context/visual cues are constructed.",
+    "templates": []
+  }
+]
