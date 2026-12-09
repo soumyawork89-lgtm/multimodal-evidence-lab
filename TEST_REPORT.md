@@ -21,3 +21,6 @@ The unknown-word string is invented for testing. The UI was exercised through th
 
 ## v7.3 regression and UI checks
 All 12 v7.2 test cases and the three-turn dialogue/undo sequence were rerun successfully. New UI assertions passed for hidden initial context editor, direct Bengali word lookup, Add clues conversation from recorded BLACK and GOAT, mixed-language contextual inference, editing prior observations, clearing clues on new lexical input, visible education description, and narrow mobile viewport without horizontal overflow. No JavaScript page errors. These tests used the same storage adapter; they do not establish speaker validation or educational effectiveness.
+
+## v7.4 UI regression
+Chromium with in-memory storage adapter: normal search hides the standalone advanced evidence section; known word lookup, contextual dialogue, review and close, new word reset, unknown word conversation and mobile layout passed. No JavaScript errors. GitHub deployment and native storage persistence remain unverified.

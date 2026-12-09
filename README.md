@@ -1,4 +1,4 @@
-# Multimodal Evidence Lab v7.3
+# Multimodal Evidence Lab v7.4
 ICSSR-funded research prototype — Dr. Soumya Sankar Ghosh, VIT Bhopal University.
 
 ## Deployment
@@ -26,4 +26,7 @@ Enter the target Koda lexical form in Bengali script or Roman transcription. Des
 The parser is a local bilingual rule/attribute matcher, not unrestricted multilingual natural-language understanding. It handles selected inflections, synonyms, code-switched patterns and simple clause-local negation. It cannot translate arbitrary sentences in Koda, reliably handle all complex negation or discourse, or infer meanings outside the knowledge base. Keep the target lexical form distinct from the free-text description. Prior paper simulation and verification tools remain available. GitHub deployment is not performed by this package.
 
 ## v7.3 — Word-first conversation and Koda education
-The initial search now shows only the lexical-form field; descriptions are collected during follow-up dialogue. Advanced observation editing remains collapsed under More clues. Known words can also enter a conversation through Add clues. The landing page and How it works describe potential teacher-guided vocabulary exploration and home-language learning. These are intended educational uses, not demonstrated learning outcomes.
+The initial search now shows only the lexical-form field; descriptions are collected during follow-up dialogue. Advanced observation editing is hidden from normal search and can be opened only through explicit review or visual-upload actions. Known words can also enter a conversation through Add clues. The landing page and How it works describe potential teacher-guided vocabulary exploration and home-language learning. These are intended educational uses, not demonstrated learning outcomes.
+
+## v7.4 — Cleaner dialogue
+Removed the standalone clue expander from the public search. Follow-up questions remain active; requested evidence editing can be closed.
